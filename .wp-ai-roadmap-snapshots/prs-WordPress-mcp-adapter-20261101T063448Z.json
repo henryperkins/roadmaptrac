@@ -1,0 +1,736 @@
+[
+  {
+    "id": "WordPress/mcp-adapter#196",
+    "repo": "WordPress/mcp-adapter",
+    "number": 196,
+    "title": "fix: handle non-UTF-8 bytes in tool results to prevent transport close",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/196",
+    "isDraft": false,
+    "author": "benjithaimmortal",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "DIRTY",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-09-25T05:12:41Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 195,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      195
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#201",
+    "repo": "WordPress/mcp-adapter",
+    "number": 201,
+    "title": "Add mcp_adapter_server_config filter and fix default ability hook timing",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/201",
+    "isDraft": false,
+    "author": "ibrahimhajjaj",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "CHANGES_REQUESTED",
+    "mergeStateStatus": "DIRTY",
+    "checkState": "FAILURE",
+    "updatedAt": "2026-08-27T05:53:46Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 117,
+        "source": "closing"
+      },
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 190,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      117,
+      190
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#222",
+    "repo": "WordPress/mcp-adapter",
+    "number": 222,
+    "title": "Move HttpTransport hook registration to boot()",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/222",
+    "isDraft": false,
+    "author": "mathetos",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "DIRTY",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-08-13T18:23:33Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 52,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      52
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#231",
+    "repo": "WordPress/mcp-adapter",
+    "number": 231,
+    "title": "feat: map open_world ability annotation to openWorldHint",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/231",
+    "isDraft": false,
+    "author": "jorgefilipecosta",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-07T18:09:32Z",
+    "issueLinks": [],
+    "issues": []
+  },
+  {
+    "id": "WordPress/mcp-adapter#244",
+    "repo": "WordPress/mcp-adapter",
+    "number": 244,
+    "title": "Make the built-in discover/get-info/execute tools' MCP exposure check filterable (#243)",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/244",
+    "isDraft": false,
+    "author": "raftaar1191",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "DIRTY",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-08-27T10:08:53Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 243,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      243
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#258",
+    "repo": "WordPress/mcp-adapter",
+    "number": 258,
+    "title": "Feat/resource meta",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/258",
+    "isDraft": false,
+    "author": "AshishJii",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "DIRTY",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-08-27T06:17:23Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 245,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      245
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#259",
+    "repo": "WordPress/mcp-adapter",
+    "number": 259,
+    "title": "Nullable singletons, WP-CLI alias & notices",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/259",
+    "isDraft": false,
+    "author": "murshed",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "DIRTY",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-08-27T06:12:50Z",
+    "issueLinks": [],
+    "issues": []
+  },
+  {
+    "id": "WordPress/mcp-adapter#299",
+    "repo": "WordPress/mcp-adapter",
+    "number": 299,
+    "title": "Fix resources/read 500 on ability-backed resources with an object input schema",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/299",
+    "isDraft": false,
+    "author": "shoemoney",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-20T05:31:06Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 261,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      261
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#309",
+    "repo": "WordPress/mcp-adapter",
+    "number": 309,
+    "title": "Keep the STDIO bridge alive when standard input is a socket",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/309",
+    "isDraft": false,
+    "author": "Alexrydder",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "DIRTY",
+    "checkState": "FAILURE",
+    "updatedAt": "2026-10-05T19:21:24Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 308,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      308
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#333",
+    "repo": "WordPress/mcp-adapter",
+    "number": 333,
+    "title": "Validate the HTTP Origin header on the Streamable HTTP transport",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/333",
+    "isDraft": false,
+    "author": "theaminulai",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "DIRTY",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-09-21T08:35:30Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 323,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      323
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#335",
+    "repo": "WordPress/mcp-adapter",
+    "number": 335,
+    "title": "Add unit tests for ConsoleObservabilityHandler",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/335",
+    "isDraft": false,
+    "author": "noruzzamans",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-21T19:50:39Z",
+    "issueLinks": [],
+    "issues": []
+  },
+  {
+    "id": "WordPress/mcp-adapter#359",
+    "repo": "WordPress/mcp-adapter",
+    "number": 359,
+    "title": "Avoid _doing_it_wrong notice for unknown ability names",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/359",
+    "isDraft": false,
+    "author": "snehapatil2001",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "DIRTY",
+    "checkState": "FAILURE",
+    "updatedAt": "2026-10-07T18:08:48Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 331,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      331
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#371",
+    "repo": "WordPress/mcp-adapter",
+    "number": 371,
+    "title": "Search abilities by keyword in the default server discovery",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/371",
+    "isDraft": false,
+    "author": "galatanovidiu",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "DIRTY",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-28T14:34:20Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 370,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      370
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#374",
+    "repo": "WordPress/mcp-adapter",
+    "number": 374,
+    "title": "Preserve WP_Error code and data in MCP tool execution error results",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/374",
+    "isDraft": false,
+    "author": "Malayt04",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "DIRTY",
+    "checkState": "FAILURE",
+    "updatedAt": "2026-10-28T14:19:38Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 298,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      298
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#376",
+    "repo": "WordPress/mcp-adapter",
+    "number": 376,
+    "title": "Add a read-only MCP Adapter section to Site Health",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/376",
+    "isDraft": false,
+    "author": "webmyc",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "FAILURE",
+    "updatedAt": "2026-10-08T14:35:06Z",
+    "issueLinks": [],
+    "issues": []
+  },
+  {
+    "id": "WordPress/mcp-adapter#377",
+    "repo": "WordPress/mcp-adapter",
+    "number": 377,
+    "title": "Validate the HTTP Origin header on MCP requests",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/377",
+    "isDraft": false,
+    "author": "webmyc",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-17T10:13:11Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 323,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      323
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#396",
+    "repo": "WordPress/mcp-adapter",
+    "number": 396,
+    "title": "Do not discover an unrecognised mcp.type as a tool",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/396",
+    "isDraft": false,
+    "author": "BenKalsky",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-16T22:58:30Z",
+    "issueLinks": [],
+    "issues": []
+  },
+  {
+    "id": "WordPress/mcp-adapter#408",
+    "repo": "WordPress/mcp-adapter",
+    "number": 408,
+    "title": "Add maintainer docs",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/408",
+    "isDraft": false,
+    "author": "jeffpaul",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-22T01:57:21Z",
+    "issueLinks": [],
+    "issues": []
+  },
+  {
+    "id": "WordPress/mcp-adapter#410",
+    "repo": "WordPress/mcp-adapter",
+    "number": 410,
+    "title": "Session recovery: delete only the oversized map that was read (#395)",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/410",
+    "isDraft": false,
+    "author": "BenKalsky",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-23T01:16:32Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 395,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      395
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#412",
+    "repo": "WordPress/mcp-adapter",
+    "number": 412,
+    "title": "D1: Add an explicit empty input schema to discover-abilities",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/412",
+    "isDraft": false,
+    "author": "softglazee",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-23T19:29:43Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 381,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      381
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#413",
+    "repo": "WordPress/mcp-adapter",
+    "number": 413,
+    "title": "Flush the runtime object cache before each STDIO message",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/413",
+    "isDraft": false,
+    "author": "softglazee",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-23T19:43:55Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 409,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      409
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#414",
+    "repo": "WordPress/mcp-adapter",
+    "number": 414,
+    "title": "Say why the default HTTP permission check refused a request",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/414",
+    "isDraft": false,
+    "author": "softglazee",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-23T19:44:49Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 398,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      398
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#416",
+    "repo": "WordPress/mcp-adapter",
+    "number": 416,
+    "title": "Use the negotiated version when MCP-Protocol-Version is absent",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/416",
+    "isDraft": false,
+    "author": "softglazee",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-23T19:52:07Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 411,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      411
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#417",
+    "repo": "WordPress/mcp-adapter",
+    "number": 417,
+    "title": "D3: Stand down instead of a fatal error when another copy loaded first, and say which copy is running",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/417",
+    "isDraft": false,
+    "author": "webmyc",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-24T21:41:11Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 177,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      177
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#418",
+    "repo": "WordPress/mcp-adapter",
+    "number": 418,
+    "title": "Fire an action when a tool call is refused by its permission check",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/418",
+    "isDraft": false,
+    "author": "yaman-694",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-25T09:11:12Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 400,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      400
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#419",
+    "repo": "WordPress/mcp-adapter",
+    "number": 419,
+    "title": "Reset runtime object cache between STDIO requests",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/419",
+    "isDraft": false,
+    "author": "AshishJii",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "FAILURE",
+    "updatedAt": "2026-10-26T04:46:35Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 409,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      409
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#420",
+    "repo": "WordPress/mcp-adapter",
+    "number": 420,
+    "title": "docs: explain when McpAdapter::get_servers() is populated",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/420",
+    "isDraft": false,
+    "author": "hmbashar",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-26T15:46:15Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 180,
+        "source": "fallback-branch"
+      }
+    ],
+    "issues": [
+      180
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#423",
+    "repo": "WordPress/mcp-adapter",
+    "number": 423,
+    "title": "Docs: use the registered command name in the serve examples",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/423",
+    "isDraft": false,
+    "author": "superherono",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-28T14:57:38Z",
+    "issueLinks": [],
+    "issues": []
+  },
+  {
+    "id": "WordPress/mcp-adapter#425",
+    "repo": "WordPress/mcp-adapter",
+    "number": 425,
+    "title": "Fix resource contents JSON array shape",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/425",
+    "isDraft": false,
+    "author": "rootzero00",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-28T21:34:43Z",
+    "issueLinks": [],
+    "issues": []
+  },
+  {
+    "id": "WordPress/mcp-adapter#427",
+    "repo": "WordPress/mcp-adapter",
+    "number": 427,
+    "title": "Docs: clarify default server config filter timing and unresolved abilities",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/427",
+    "isDraft": false,
+    "author": "hidden0705",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-29T03:49:06Z",
+    "issueLinks": [],
+    "issues": []
+  },
+  {
+    "id": "WordPress/mcp-adapter#429",
+    "repo": "WordPress/mcp-adapter",
+    "number": 429,
+    "title": "Refactor HTTP method checks to named constants",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/429",
+    "isDraft": false,
+    "author": "rootzero00",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-10-29T22:19:45Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 64,
+        "source": "fallback-body"
+      }
+    ],
+    "issues": [
+      64
+    ]
+  },
+  {
+    "id": "WordPress/mcp-adapter#430",
+    "repo": "WordPress/mcp-adapter",
+    "number": 430,
+    "title": "PoC: consume abilities via the `wordpress-abilities` package",
+    "url": "https://github.com/WordPress/mcp-adapter/pull/430",
+    "isDraft": true,
+    "author": "nikmclaughlin",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "REVIEW_REQUIRED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "FAILURE",
+    "updatedAt": "2026-10-31T16:31:56Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/mcp-adapter",
+        "number": 426,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      426
+    ]
+  }
+]

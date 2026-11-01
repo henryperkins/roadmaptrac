@@ -1,0 +1,1110 @@
+[
+  {
+    "id": "WordPress/ai#21",
+    "repo": "WordPress/ai",
+    "number": 21,
+    "title": "How to best support hundreds or thousands of abilities",
+    "url": "https://github.com/WordPress/ai/issues/21",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Question"
+    ],
+    "assignees": [],
+    "author": "JasonTheAdams",
+    "isBot": false,
+    "comments": 11,
+    "createdAt": "2025-09-08T20:35:04Z",
+    "updatedAt": "2026-10-14T01:22:49Z"
+  },
+  {
+    "id": "WordPress/ai#32",
+    "repo": "WordPress/ai",
+    "number": 32,
+    "title": "Add AI Playground interface (prompt testing & debug tools)",
+    "url": "https://github.com/WordPress/ai/issues/32",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [],
+    "assignees": [],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 3,
+    "createdAt": "2025-10-06T20:59:14Z",
+    "updatedAt": "2026-05-04T18:19:46Z"
+  },
+  {
+    "id": "WordPress/ai#37",
+    "repo": "WordPress/ai",
+    "number": 37,
+    "title": "MCP usage across features and request routing",
+    "url": "https://github.com/WordPress/ai/issues/37",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [],
+    "assignees": [],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 2,
+    "createdAt": "2025-10-06T21:30:20Z",
+    "updatedAt": "2026-08-05T02:58:11Z"
+  },
+  {
+    "id": "WordPress/ai#40",
+    "repo": "WordPress/ai",
+    "number": 40,
+    "title": "WordPress Core Abilities",
+    "url": "https://github.com/WordPress/ai/issues/40",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [
+      "gziolo",
+      "jorgefilipecosta"
+    ],
+    "author": "Jameswlepage",
+    "isBot": false,
+    "comments": 46,
+    "createdAt": "2025-08-31T22:37:44Z",
+    "updatedAt": "2026-10-15T16:34:23Z"
+  },
+  {
+    "id": "WordPress/ai#47",
+    "repo": "WordPress/ai",
+    "number": 47,
+    "title": "Low-/no-tech educational content",
+    "url": "https://github.com/WordPress/ai/issues/47",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "Good first issue",
+      "[Type] Task",
+      "Help Wanted"
+    ],
+    "assignees": [],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 9,
+    "createdAt": "2025-10-20T22:16:55Z",
+    "updatedAt": "2026-10-21T15:54:54Z"
+  },
+  {
+    "id": "WordPress/ai#90",
+    "repo": "WordPress/ai",
+    "number": 90,
+    "title": "Clarify and consolidate Title Generation options in UI and Experiment settings",
+    "url": "https://github.com/WordPress/ai/issues/90",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Enhancement",
+      "Needs Design Feedback",
+      "Help Wanted",
+      "[Experiment] Title Generation"
+    ],
+    "assignees": [],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 2,
+    "createdAt": "2025-11-18T19:04:29Z",
+    "updatedAt": "2026-10-15T07:48:27Z"
+  },
+  {
+    "id": "WordPress/ai#142",
+    "repo": "WordPress/ai",
+    "number": 142,
+    "title": "Frontend chat agent powered by site content",
+    "url": "https://github.com/WordPress/ai/issues/142",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Enhancement",
+      "Needs Design"
+    ],
+    "assignees": [],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 3,
+    "createdAt": "2025-12-08T21:27:20Z",
+    "updatedAt": "2026-08-05T03:17:24Z"
+  },
+  {
+    "id": "WordPress/ai#186",
+    "repo": "WordPress/ai",
+    "number": 186,
+    "title": "Add tone adjustment controls for AI-generated content",
+    "url": "https://github.com/WordPress/ai/issues/186",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 4,
+    "createdAt": "2026-01-17T21:07:45Z",
+    "updatedAt": "2026-03-10T17:54:39Z"
+  },
+  {
+    "id": "WordPress/ai#188",
+    "repo": "WordPress/ai",
+    "number": 188,
+    "title": "Add persona-driven content generation experiments",
+    "url": "https://github.com/WordPress/ai/issues/188",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 0,
+    "createdAt": "2026-01-17T21:11:04Z",
+    "updatedAt": "2026-10-26T21:18:59Z"
+  },
+  {
+    "id": "WordPress/ai#189",
+    "repo": "WordPress/ai",
+    "number": 189,
+    "title": "Explore an admin Site Agent for executing WordPress actions",
+    "url": "https://github.com/WordPress/ai/issues/189",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [
+      "Vrishabhsk"
+    ],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 4,
+    "createdAt": "2026-01-17T21:12:39Z",
+    "updatedAt": "2026-10-23T02:42:00Z"
+  },
+  {
+    "id": "WordPress/ai#190",
+    "repo": "WordPress/ai",
+    "number": 190,
+    "title": "Add site-wide AI-powered content insights",
+    "url": "https://github.com/WordPress/ai/issues/190",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [
+      "yogeshbhutkar"
+    ],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 2,
+    "createdAt": "2026-01-17T21:13:58Z",
+    "updatedAt": "2026-06-30T18:13:33Z"
+  },
+  {
+    "id": "WordPress/ai#238",
+    "repo": "WordPress/ai",
+    "number": 238,
+    "title": "Add focus-aware crop suggestions",
+    "url": "https://github.com/WordPress/ai/issues/238",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Enhancement",
+      "Needs Design",
+      "Help Wanted",
+      "[Experiment] Image Generation"
+    ],
+    "assignees": [
+      "TylerB24890"
+    ],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 2,
+    "createdAt": "2026-02-20T03:42:22Z",
+    "updatedAt": "2026-08-18T20:04:04Z"
+  },
+  {
+    "id": "WordPress/ai#282",
+    "repo": "WordPress/ai",
+    "number": 282,
+    "title": "Chat experiment: Integration outside the editor and outside single-task AI use",
+    "url": "https://github.com/WordPress/ai/issues/282",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Enhancement",
+      "Needs Design"
+    ],
+    "assignees": [
+      "whyisjake"
+    ],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 1,
+    "createdAt": "2026-03-07T00:28:46Z",
+    "updatedAt": "2026-10-28T19:00:23Z"
+  },
+  {
+    "id": "WordPress/ai#297",
+    "repo": "WordPress/ai",
+    "number": 297,
+    "title": "New experiment: Content Generation",
+    "url": "https://github.com/WordPress/ai/issues/297",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Enhancement",
+      "Needs Design"
+    ],
+    "assignees": [
+      "karmatosed"
+    ],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 3,
+    "createdAt": "2026-03-11T16:49:26Z",
+    "updatedAt": "2026-10-14T19:54:50Z"
+  },
+  {
+    "id": "WordPress/ai#324",
+    "repo": "WordPress/ai",
+    "number": 324,
+    "title": "Evolve Refine from Notes into collaborative and agentic editorial workflows",
+    "url": "https://github.com/WordPress/ai/issues/324",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [
+      "zeus2611"
+    ],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 7,
+    "createdAt": "2026-03-19T16:36:03Z",
+    "updatedAt": "2026-10-29T19:32:19Z"
+  },
+  {
+    "id": "WordPress/ai#325",
+    "repo": "WordPress/ai",
+    "number": 325,
+    "title": "Integrate media features and experiments with Gutenberg's experimental Media Editor",
+    "url": "https://github.com/WordPress/ai/issues/325",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [
+      "TylerB24890"
+    ],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 9,
+    "createdAt": "2026-03-19T18:28:22Z",
+    "updatedAt": "2026-05-19T18:34:03Z"
+  },
+  {
+    "id": "WordPress/ai#338",
+    "repo": "WordPress/ai",
+    "number": 338,
+    "title": "New Experiments: Analytics-aware content and amplification recommendations",
+    "url": "https://github.com/WordPress/ai/issues/338",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Enhancement",
+      "Needs Design",
+      "Help Wanted"
+    ],
+    "assignees": [
+      "zeus2611"
+    ],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 7,
+    "createdAt": "2026-03-23T21:11:57Z",
+    "updatedAt": "2026-10-28T22:44:44Z"
+  },
+  {
+    "id": "WordPress/ai#348",
+    "repo": "WordPress/ai",
+    "number": 348,
+    "title": "Feature Request: Unified AI Management Layer for WordPress Core",
+    "url": "https://github.com/WordPress/ai/issues/348",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [],
+    "author": "HILAYTRIVEDI",
+    "isBot": false,
+    "comments": 2,
+    "createdAt": "2026-03-29T08:26:29Z",
+    "updatedAt": "2026-04-09T02:47:07Z"
+  },
+  {
+    "id": "WordPress/ai#354",
+    "repo": "WordPress/ai",
+    "number": 354,
+    "title": "Unifiied Abilities exposure controls",
+    "url": "https://github.com/WordPress/ai/issues/354",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [],
+    "author": "artpi",
+    "isBot": false,
+    "comments": 6,
+    "createdAt": "2026-03-30T11:05:21Z",
+    "updatedAt": "2026-09-30T11:15:23Z"
+  },
+  {
+    "id": "WordPress/ai#425",
+    "repo": "WordPress/ai",
+    "number": 425,
+    "title": "Update placement of Alt Text generation buttons",
+    "url": "https://github.com/WordPress/ai/issues/425",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Enhancement",
+      "[Status] Blocked",
+      "Help Wanted"
+    ],
+    "assignees": [],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 6,
+    "createdAt": "2026-04-13T19:38:30Z",
+    "updatedAt": "2026-10-08T19:45:26Z"
+  },
+  {
+    "id": "WordPress/ai#430",
+    "repo": "WordPress/ai",
+    "number": 430,
+    "title": "Skills in a WordPress admin context",
+    "url": "https://github.com/WordPress/ai/issues/430",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [],
+    "assignees": [],
+    "author": "swissspidy",
+    "isBot": false,
+    "comments": 9,
+    "createdAt": "2026-04-15T12:24:10Z",
+    "updatedAt": "2026-04-27T12:05:18Z"
+  },
+  {
+    "id": "WordPress/ai#502",
+    "repo": "WordPress/ai",
+    "number": 502,
+    "title": "Define how AI provider plugins are discovered, labeled, and surfaced in Connectors",
+    "url": "https://github.com/WordPress/ai/issues/502",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 1,
+    "createdAt": "2026-05-04T18:39:49Z",
+    "updatedAt": "2026-05-05T01:53:29Z"
+  },
+  {
+    "id": "WordPress/ai#625",
+    "repo": "WordPress/ai",
+    "number": 625,
+    "title": "New Experiment: Social Content Generation for platform-specific social posts",
+    "url": "https://github.com/WordPress/ai/issues/625",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Enhancement",
+      "Needs Design"
+    ],
+    "assignees": [
+      "Malayt04"
+    ],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 4,
+    "createdAt": "2026-05-26T18:26:52Z",
+    "updatedAt": "2026-08-21T14:53:53Z"
+  },
+  {
+    "id": "WordPress/ai#736",
+    "repo": "WordPress/ai",
+    "number": 736,
+    "title": "Expose role/user access controls per feature/experiment",
+    "url": "https://github.com/WordPress/ai/issues/736",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 9,
+    "createdAt": "2026-06-16T16:46:00Z",
+    "updatedAt": "2026-10-29T19:38:44Z"
+  },
+  {
+    "id": "WordPress/ai#741",
+    "repo": "WordPress/ai",
+    "number": 741,
+    "title": "AI Admin Pages Exhibit Visible Flicker During Initial Render",
+    "url": "https://github.com/WordPress/ai/issues/741",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Bug"
+    ],
+    "assignees": [
+      "prasadkarmalkar"
+    ],
+    "author": "ankitguptaindia",
+    "isBot": false,
+    "comments": 10,
+    "createdAt": "2026-06-17T15:59:15Z",
+    "updatedAt": "2026-10-29T06:49:26Z"
+  },
+  {
+    "id": "WordPress/ai#844",
+    "repo": "WordPress/ai",
+    "number": 844,
+    "title": "New Experiment: Semantic search in wp admin",
+    "url": "https://github.com/WordPress/ai/issues/844",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [
+      "priyanshuhaldar007"
+    ],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 1,
+    "createdAt": "2026-07-08T19:54:17Z",
+    "updatedAt": "2026-08-05T20:26:11Z"
+  },
+  {
+    "id": "WordPress/ai#875",
+    "repo": "WordPress/ai",
+    "number": 875,
+    "title": "New Experiment: Suggest internal links within post content",
+    "url": "https://github.com/WordPress/ai/issues/875",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Enhancement",
+      "Help Wanted"
+    ],
+    "assignees": [
+      "Infinite-Null"
+    ],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 4,
+    "createdAt": "2026-07-16T22:42:07Z",
+    "updatedAt": "2026-09-17T17:59:04Z"
+  },
+  {
+    "id": "WordPress/ai#918",
+    "repo": "WordPress/ai",
+    "number": 918,
+    "title": "Feature: AI-generated llms.txt - a curated, LLM-friendly site index served at /llms.txt",
+    "url": "https://github.com/WordPress/ai/issues/918",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [],
+    "author": "hbhalodia",
+    "isBot": false,
+    "comments": 5,
+    "createdAt": "2026-08-07T06:04:35Z",
+    "updatedAt": "2026-10-21T16:49:07Z"
+  },
+  {
+    "id": "WordPress/ai#923",
+    "repo": "WordPress/ai",
+    "number": 923,
+    "title": "Introduce agent users to give AI agents an auditable identity",
+    "url": "https://github.com/WordPress/ai/issues/923",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [
+      "gziolo"
+    ],
+    "author": "gziolo",
+    "isBot": false,
+    "comments": 27,
+    "createdAt": "2026-08-10T14:27:36Z",
+    "updatedAt": "2026-10-28T22:44:01Z"
+  },
+  {
+    "id": "WordPress/ai#953",
+    "repo": "WordPress/ai",
+    "number": 953,
+    "title": "C2PA Monitor: JUMBF box reader and CBOR decoder for c2pa.decoded",
+    "url": "https://github.com/WordPress/ai/issues/953",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [],
+    "assignees": [
+      "i-am-chitti"
+    ],
+    "author": "lnispel",
+    "isBot": false,
+    "comments": 3,
+    "createdAt": "2026-08-18T19:34:58Z",
+    "updatedAt": "2026-10-28T22:45:20Z"
+  },
+  {
+    "id": "WordPress/ai#954",
+    "repo": "WordPress/ai",
+    "number": 954,
+    "title": "C2PA Monitor: In-browser cryptographic verification via @contentauth/sdk",
+    "url": "https://github.com/WordPress/ai/issues/954",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "Help Wanted"
+    ],
+    "assignees": [],
+    "author": "lnispel",
+    "isBot": false,
+    "comments": 5,
+    "createdAt": "2026-08-18T19:35:15Z",
+    "updatedAt": "2026-10-28T14:43:28Z"
+  },
+  {
+    "id": "WordPress/ai#956",
+    "repo": "WordPress/ai",
+    "number": 956,
+    "title": "C2PA Monitor: Preserve C2PA manifests through WordPress GD/Imagick subsize pipeline",
+    "url": "https://github.com/WordPress/ai/issues/956",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "Help Wanted"
+    ],
+    "assignees": [],
+    "author": "lnispel",
+    "isBot": false,
+    "comments": 2,
+    "createdAt": "2026-08-18T19:35:44Z",
+    "updatedAt": "2026-10-28T14:43:01Z"
+  },
+  {
+    "id": "WordPress/ai#957",
+    "repo": "WordPress/ai",
+    "number": 957,
+    "title": "C2PA Monitor: Pre-fill CAI Verify tool with publicly reachable attachment URL (?source=)",
+    "url": "https://github.com/WordPress/ai/issues/957",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "Help Wanted"
+    ],
+    "assignees": [
+      "adity982"
+    ],
+    "author": "lnispel",
+    "isBot": false,
+    "comments": 2,
+    "createdAt": "2026-08-18T19:36:04Z",
+    "updatedAt": "2026-10-28T14:34:31Z"
+  },
+  {
+    "id": "WordPress/ai#962",
+    "repo": "WordPress/ai",
+    "number": 962,
+    "title": "Tracking: Implement Embedding Support",
+    "url": "https://github.com/WordPress/ai/issues/962",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Overview"
+    ],
+    "assignees": [
+      "dkotter"
+    ],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 3,
+    "createdAt": "2026-08-20T17:47:47Z",
+    "updatedAt": "2026-10-28T15:37:34Z"
+  },
+  {
+    "id": "WordPress/ai#971",
+    "repo": "WordPress/ai",
+    "number": 971,
+    "title": "RFC: AI governance experiment for role-based usage controls",
+    "url": "https://github.com/WordPress/ai/issues/971",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [],
+    "assignees": [
+      "WouterP0lman"
+    ],
+    "author": "WouterP0lman",
+    "isBot": false,
+    "comments": 3,
+    "createdAt": "2026-08-25T00:40:06Z",
+    "updatedAt": "2026-10-14T12:39:06Z"
+  },
+  {
+    "id": "WordPress/ai#994",
+    "repo": "WordPress/ai",
+    "number": 994,
+    "title": "Improving onboarding",
+    "url": "https://github.com/WordPress/ai/issues/994",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "Needs Design"
+    ],
+    "assignees": [
+      "karmatosed"
+    ],
+    "author": "JasonTheAdams",
+    "isBot": false,
+    "comments": 2,
+    "createdAt": "2026-09-03T18:01:56Z",
+    "updatedAt": "2026-10-18T11:23:43Z"
+  },
+  {
+    "id": "WordPress/ai#1003",
+    "repo": "WordPress/ai",
+    "number": 1003,
+    "title": "Let the AI Workspace's tool surface come from the Abilities API",
+    "url": "https://github.com/WordPress/ai/issues/1003",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [],
+    "assignees": [
+      "whyisjake"
+    ],
+    "author": "whyisjake",
+    "isBot": false,
+    "comments": 1,
+    "createdAt": "2026-09-04T14:46:50Z",
+    "updatedAt": "2026-10-14T01:29:08Z"
+  },
+  {
+    "id": "WordPress/ai#1006",
+    "repo": "WordPress/ai",
+    "number": 1006,
+    "title": "AI Workspace: the failure and replay stories need policies, not patches",
+    "url": "https://github.com/WordPress/ai/issues/1006",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [],
+    "assignees": [],
+    "author": "whyisjake",
+    "isBot": false,
+    "comments": 1,
+    "createdAt": "2026-09-05T02:09:06Z",
+    "updatedAt": "2026-09-29T16:11:56Z"
+  },
+  {
+    "id": "WordPress/ai#1017",
+    "repo": "WordPress/ai",
+    "number": 1017,
+    "title": "New Experiment: AI-assisted custom block creation",
+    "url": "https://github.com/WordPress/ai/issues/1017",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 4,
+    "createdAt": "2026-09-10T19:34:31Z",
+    "updatedAt": "2026-10-16T18:30:31Z"
+  },
+  {
+    "id": "WordPress/ai#1058",
+    "repo": "WordPress/ai",
+    "number": 1058,
+    "title": "C2PA: new Content Credentials for generated sub-sizes",
+    "url": "https://github.com/WordPress/ai/issues/1058",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "Help Wanted"
+    ],
+    "assignees": [
+      "Maurice1969DB"
+    ],
+    "author": "Maurice1969DB",
+    "isBot": false,
+    "comments": 5,
+    "createdAt": "2026-09-24T12:24:26Z",
+    "updatedAt": "2026-10-28T16:49:10Z"
+  },
+  {
+    "id": "WordPress/ai#1061",
+    "repo": "WordPress/ai",
+    "number": 1061,
+    "title": "Formalize an HTML to block conversion tool",
+    "url": "https://github.com/WordPress/ai/issues/1061",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "Help Wanted"
+    ],
+    "assignees": [],
+    "author": "annezazu",
+    "isBot": false,
+    "comments": 11,
+    "createdAt": "2026-09-25T18:26:09Z",
+    "updatedAt": "2026-10-08T14:32:20Z"
+  },
+  {
+    "id": "WordPress/ai#1062",
+    "repo": "WordPress/ai",
+    "number": 1062,
+    "title": "Add a `core/media-query` ability (read-only Media Library coverage)",
+    "url": "https://github.com/WordPress/ai/issues/1062",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [
+      "jorgefilipecosta"
+    ],
+    "author": "whyisjake",
+    "isBot": false,
+    "comments": 5,
+    "createdAt": "2026-09-26T22:08:17Z",
+    "updatedAt": "2026-10-29T19:33:36Z"
+  },
+  {
+    "id": "WordPress/ai#1063",
+    "repo": "WordPress/ai",
+    "number": 1063,
+    "title": "Add a `core/terms-query` ability (taxonomies, categories, tags)",
+    "url": "https://github.com/WordPress/ai/issues/1063",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [
+      "jorgefilipecosta",
+      "muneeb-ashraf"
+    ],
+    "author": "whyisjake",
+    "isBot": false,
+    "comments": 6,
+    "createdAt": "2026-09-26T22:08:19Z",
+    "updatedAt": "2026-10-29T19:33:37Z"
+  },
+  {
+    "id": "WordPress/ai#1064",
+    "repo": "WordPress/ai",
+    "number": 1064,
+    "title": "Add a `core/comments-query` ability",
+    "url": "https://github.com/WordPress/ai/issues/1064",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [
+      "jorgefilipecosta"
+    ],
+    "author": "whyisjake",
+    "isBot": false,
+    "comments": 2,
+    "createdAt": "2026-09-26T22:08:20Z",
+    "updatedAt": "2026-10-29T19:33:38Z"
+  },
+  {
+    "id": "WordPress/ai#1071",
+    "repo": "WordPress/ai",
+    "number": 1071,
+    "title": "Add media content verification actions",
+    "url": "https://github.com/WordPress/ai/issues/1071",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Enhancement",
+      "Help Wanted"
+    ],
+    "assignees": [
+      "Maurice1969DB"
+    ],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 4,
+    "createdAt": "2026-09-29T14:59:05Z",
+    "updatedAt": "2026-10-28T16:49:09Z"
+  },
+  {
+    "id": "WordPress/ai#1079",
+    "repo": "WordPress/ai",
+    "number": 1079,
+    "title": "Rename Abilities prefix to either `core-experimental/*` or `ai/*` for future compatibility",
+    "url": "https://github.com/WordPress/ai/issues/1079",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [
+      "jorgefilipecosta"
+    ],
+    "author": "justlevine",
+    "isBot": false,
+    "comments": 1,
+    "createdAt": "2026-09-30T12:20:05Z",
+    "updatedAt": "2026-10-29T19:33:39Z"
+  },
+  {
+    "id": "WordPress/ai#1132",
+    "repo": "WordPress/ai",
+    "number": 1132,
+    "title": "Implement Asynchronous & Batch Processing for AI Requests",
+    "url": "https://github.com/WordPress/ai/issues/1132",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [],
+    "author": "Xilonz",
+    "isBot": false,
+    "comments": 2,
+    "createdAt": "2026-10-07T09:18:59Z",
+    "updatedAt": "2026-10-28T14:25:58Z"
+  },
+  {
+    "id": "WordPress/ai#1136",
+    "repo": "WordPress/ai",
+    "number": 1136,
+    "title": "New Experiment: AI-generated Topic Pages with a narrative overview and content timeline",
+    "url": "https://github.com/WordPress/ai/issues/1136",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Enhancement",
+      "Help Wanted"
+    ],
+    "assignees": [],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 2,
+    "createdAt": "2026-10-07T23:17:03Z",
+    "updatedAt": "2026-10-20T05:32:35Z"
+  },
+  {
+    "id": "WordPress/ai#1174",
+    "repo": "WordPress/ai",
+    "number": 1174,
+    "title": "Editorial Notes: Notes can be attached to stale block client IDs when the editor changes mid-request",
+    "url": "https://github.com/WordPress/ai/issues/1174",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Bug"
+    ],
+    "assignees": [
+      "yogeshbhutkar"
+    ],
+    "author": "yogeshbhutkar",
+    "isBot": false,
+    "comments": 2,
+    "createdAt": "2026-10-14T06:41:53Z",
+    "updatedAt": "2026-10-28T14:31:06Z"
+  },
+  {
+    "id": "WordPress/ai#1188",
+    "repo": "WordPress/ai",
+    "number": 1188,
+    "title": "Markdown Feeds: detect and warn when another plugin already serves Markdown to agents",
+    "url": "https://github.com/WordPress/ai/issues/1188",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [],
+    "assignees": [
+      "dhrupo"
+    ],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 2,
+    "createdAt": "2026-10-15T16:08:14Z",
+    "updatedAt": "2026-10-28T16:20:06Z"
+  },
+  {
+    "id": "WordPress/ai#1203",
+    "repo": "WordPress/ai",
+    "number": 1203,
+    "title": "New Experiment: Natural-language admin navigation in the command palette",
+    "url": "https://github.com/WordPress/ai/issues/1203",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Enhancement"
+    ],
+    "assignees": [],
+    "author": "JDeepD",
+    "isBot": false,
+    "comments": 1,
+    "createdAt": "2026-10-16T11:32:53Z",
+    "updatedAt": "2026-10-28T14:29:59Z"
+  },
+  {
+    "id": "WordPress/ai#1219",
+    "repo": "WordPress/ai",
+    "number": 1219,
+    "title": "Proposal: Context Caching and Asynchronous Job Dispatching for AI Operations",
+    "url": "https://github.com/WordPress/ai/issues/1219",
+    "state": "OPEN",
+    "milestone": "Future Release",
+    "labels": [],
+    "assignees": [],
+    "author": "SamuelSuiri",
+    "isBot": false,
+    "comments": 1,
+    "createdAt": "2026-10-24T23:33:00Z",
+    "updatedAt": "2026-10-28T14:25:48Z"
+  },
+  {
+    "id": "WordPress/ai#1220",
+    "repo": "WordPress/ai",
+    "number": 1220,
+    "title": "Meta Description: generated value not saved when Rank Math is active",
+    "url": "https://github.com/WordPress/ai/issues/1220",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Bug"
+    ],
+    "assignees": [],
+    "author": "Hugomaulwurf76",
+    "isBot": false,
+    "comments": 0,
+    "createdAt": "2026-10-25T12:48:09Z",
+    "updatedAt": "2026-10-28T13:36:37Z"
+  },
+  {
+    "id": "WordPress/ai#1221",
+    "repo": "WordPress/ai",
+    "number": 1221,
+    "title": "Editorial Notes: Fails to create Notes when a block has multiple Note threads",
+    "url": "https://github.com/WordPress/ai/issues/1221",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Bug"
+    ],
+    "assignees": [
+      "yogeshbhutkar"
+    ],
+    "author": "yogeshbhutkar",
+    "isBot": false,
+    "comments": 0,
+    "createdAt": "2026-10-26T05:03:54Z",
+    "updatedAt": "2026-10-28T14:21:19Z"
+  },
+  {
+    "id": "WordPress/ai#1231",
+    "repo": "WordPress/ai",
+    "number": 1231,
+    "title": "Markdown Feeds: `?output_format[]=markdown` triggers an \"Array to string conversion\" warning",
+    "url": "https://github.com/WordPress/ai/issues/1231",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [],
+    "assignees": [
+      "maheshbohara"
+    ],
+    "author": "maheshbohara",
+    "isBot": false,
+    "comments": 1,
+    "createdAt": "2026-10-28T13:07:16Z",
+    "updatedAt": "2026-10-28T14:20:20Z"
+  },
+  {
+    "id": "WordPress/ai#1236",
+    "repo": "WordPress/ai",
+    "number": 1236,
+    "title": "Release version 1.5.0",
+    "url": "https://github.com/WordPress/ai/issues/1236",
+    "state": "OPEN",
+    "milestone": "1.5.0",
+    "labels": [],
+    "assignees": [
+      "dkotter",
+      "jeffpaul"
+    ],
+    "author": "jeffpaul",
+    "isBot": false,
+    "comments": 4,
+    "createdAt": "2026-10-28T15:40:38Z",
+    "updatedAt": "2026-10-30T00:23:36Z"
+  },
+  {
+    "id": "WordPress/ai#1240",
+    "repo": "WordPress/ai",
+    "number": 1240,
+    "title": "Only register the plugin's copies of `core/settings-get`, `core/users-query` and `core/content-query` when WordPress core does not provide them",
+    "url": "https://github.com/WordPress/ai/issues/1240",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Enhancement",
+      "Help Wanted",
+      "Security hardening"
+    ],
+    "assignees": [],
+    "author": "saarnilauri",
+    "isBot": false,
+    "comments": 0,
+    "createdAt": "2026-10-29T12:21:49Z",
+    "updatedAt": "2026-10-29T19:33:40Z"
+  },
+  {
+    "id": "WordPress/ai#1241",
+    "repo": "WordPress/ai",
+    "number": 1241,
+    "title": "`core/content-query` author visibility counts published posts in post types that are not publicly viewable",
+    "url": "https://github.com/WordPress/ai/issues/1241",
+    "state": "OPEN",
+    "milestone": "1.6.0",
+    "labels": [
+      "[Type] Bug"
+    ],
+    "assignees": [],
+    "author": "saarnilauri",
+    "isBot": false,
+    "comments": 5,
+    "createdAt": "2026-10-29T12:24:59Z",
+    "updatedAt": "2026-10-30T11:21:23Z"
+  }
+]
