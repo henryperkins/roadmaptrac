@@ -1,0 +1,594 @@
+[
+  {
+    "id": "WordPress/ai#494",
+    "repo": "WordPress/ai",
+    "number": 494,
+    "title": "[Feature]: Issue 238 | Focus-aware crop suggestions",
+    "url": "https://github.com/WordPress/ai/pull/494",
+    "isDraft": false,
+    "author": "TylerB24890",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "DIRTY",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-12-01T17:41:26Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 238,
+        "source": "fallback-title"
+      }
+    ],
+    "issues": [
+      238
+    ]
+  },
+  {
+    "id": "WordPress/ai#683",
+    "repo": "WordPress/ai",
+    "number": 683,
+    "title": "Add native vector search",
+    "url": "https://github.com/WordPress/ai/pull/683",
+    "isDraft": true,
+    "author": "artpi",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "DIRTY",
+    "checkState": "FAILURE",
+    "updatedAt": "2026-12-03T17:52:59Z",
+    "issueLinks": [],
+    "issues": []
+  },
+  {
+    "id": "WordPress/ai#789",
+    "repo": "WordPress/ai",
+    "number": 789,
+    "title": "Update bundled wp deps (theme, ui, dataviews, admin-ui)",
+    "url": "https://github.com/WordPress/ai/pull/789",
+    "isDraft": false,
+    "author": "simison",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "DIRTY",
+    "checkState": "FAILURE",
+    "updatedAt": "2026-12-01T17:41:41Z",
+    "issueLinks": [],
+    "issues": []
+  },
+  {
+    "id": "WordPress/ai#887",
+    "repo": "WordPress/ai",
+    "number": 887,
+    "title": "Experiment: Add Internal link suggestions",
+    "url": "https://github.com/WordPress/ai/pull/887",
+    "isDraft": false,
+    "author": "Infinite-Null",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "CHANGES_REQUESTED",
+    "mergeStateStatus": "DIRTY",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-12-03T17:52:44Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 875,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      875
+    ]
+  },
+  {
+    "id": "WordPress/ai#891",
+    "repo": "WordPress/ai",
+    "number": 891,
+    "title": "Feat: Add semantic search experiment to AI plugin",
+    "url": "https://github.com/WordPress/ai/pull/891",
+    "isDraft": false,
+    "author": "priyanshuhaldar007",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "CHANGES_REQUESTED",
+    "mergeStateStatus": "DIRTY",
+    "checkState": "FAILURE",
+    "updatedAt": "2026-12-03T17:51:44Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 844,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      844
+    ]
+  },
+  {
+    "id": "WordPress/ai#1027",
+    "repo": "WordPress/ai",
+    "number": 1027,
+    "title": "[WIP 🚧] Content Translation: Enable per-block translation",
+    "url": "https://github.com/WordPress/ai/pull/1027",
+    "isDraft": true,
+    "author": "yogeshbhutkar",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "DIRTY",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-12-01T17:41:41Z",
+    "issueLinks": [],
+    "issues": []
+  },
+  {
+    "id": "WordPress/ai#1068",
+    "repo": "WordPress/ai",
+    "number": 1068,
+    "title": "Feat[Experiment]: Add Agent Users linked with parent user accounts",
+    "url": "https://github.com/WordPress/ai/pull/1068",
+    "isDraft": false,
+    "author": "nerrad",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "DIRTY",
+    "checkState": "FAILURE",
+    "updatedAt": "2026-12-03T17:25:58Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 923,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      923
+    ]
+  },
+  {
+    "id": "WordPress/ai#1083",
+    "repo": "WordPress/ai",
+    "number": 1083,
+    "title": "AI Workspace: stream provider replies once the PHP AI Client can",
+    "url": "https://github.com/WordPress/ai/pull/1083",
+    "isDraft": true,
+    "author": "whyisjake",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "DIRTY",
+    "checkState": "FAILURE",
+    "updatedAt": "2026-12-03T17:24:23Z",
+    "issueLinks": [],
+    "issues": []
+  },
+  {
+    "id": "WordPress/ai#1100",
+    "repo": "WordPress/ai",
+    "number": 1100,
+    "title": "Add core/comments-query ability: single-comment lookup by ID",
+    "url": "https://github.com/WordPress/ai/pull/1100",
+    "isDraft": false,
+    "author": "theaminulai",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "CHANGES_REQUESTED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-12-01T19:26:52Z",
+    "issueLinks": [],
+    "issues": []
+  },
+  {
+    "id": "WordPress/ai#1106",
+    "repo": "WordPress/ai",
+    "number": 1106,
+    "title": "Add core/post-types-query ability",
+    "url": "https://github.com/WordPress/ai/pull/1106",
+    "isDraft": true,
+    "author": "jorgefilipecosta",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-12-01T19:27:03Z",
+    "issueLinks": [],
+    "issues": []
+  },
+  {
+    "id": "WordPress/ai#1156",
+    "repo": "WordPress/ai",
+    "number": 1156,
+    "title": "Add Personas experiment for persona-driven content generation",
+    "url": "https://github.com/WordPress/ai/pull/1156",
+    "isDraft": false,
+    "author": "the-hercules",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-12-04T11:23:54Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 188,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      188
+    ]
+  },
+  {
+    "id": "WordPress/ai#1180",
+    "repo": "WordPress/ai",
+    "number": 1180,
+    "title": "Add privacy policy text and a personal data exporter/eraser for AI request logs",
+    "url": "https://github.com/WordPress/ai/pull/1180",
+    "isDraft": false,
+    "author": "jeffpaul",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "CHANGES_REQUESTED",
+    "mergeStateStatus": "DIRTY",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-12-02T18:56:20Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 1166,
+        "source": "fallback-body"
+      }
+    ],
+    "issues": [
+      1166
+    ]
+  },
+  {
+    "id": "WordPress/ai#1306",
+    "repo": "WordPress/ai",
+    "number": 1306,
+    "title": "Experiment: Topic Pages - Introduce narrative guides for category archives",
+    "url": "https://github.com/WordPress/ai/pull/1306",
+    "isDraft": false,
+    "author": "himanshupathak95",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "DIRTY",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-12-04T15:10:41Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 1136,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      1136
+    ]
+  },
+  {
+    "id": "WordPress/ai#1332",
+    "repo": "WordPress/ai",
+    "number": 1332,
+    "title": "AI Workspace: show a screen built from A2UI messages (experiment)",
+    "url": "https://github.com/WordPress/ai/pull/1332",
+    "isDraft": true,
+    "author": "whyisjake",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "DIRTY",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-12-03T17:24:24Z",
+    "issueLinks": [],
+    "issues": []
+  },
+  {
+    "id": "WordPress/ai#1333",
+    "repo": "WordPress/ai",
+    "number": 1333,
+    "title": "Consume the wordpress/abilities package (v0.2.0) as a Composer dependency",
+    "url": "https://github.com/WordPress/ai/pull/1333",
+    "isDraft": false,
+    "author": "nikmclaughlin",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "CHANGES_REQUESTED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "FAILURE",
+    "updatedAt": "2026-12-04T20:46:48Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 1289,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      1289
+    ]
+  },
+  {
+    "id": "WordPress/ai#1342",
+    "repo": "WordPress/ai",
+    "number": 1342,
+    "title": "Experiment: Add Table Caption Generation ",
+    "url": "https://github.com/WordPress/ai/pull/1342",
+    "isDraft": false,
+    "author": "Infinite-Null",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "APPROVED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-12-01T19:46:32Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 1334,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      1334
+    ]
+  },
+  {
+    "id": "WordPress/ai#1365",
+    "repo": "WordPress/ai",
+    "number": 1365,
+    "title": "Add a Wapuu-guided Get started guide with use cases to Settings > AI",
+    "url": "https://github.com/WordPress/ai/pull/1365",
+    "isDraft": false,
+    "author": "jeffpaul",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "PENDING",
+    "updatedAt": "2026-12-04T20:57:09Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 994,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      994
+    ]
+  },
+  {
+    "id": "WordPress/ai#1382",
+    "repo": "WordPress/ai",
+    "number": 1382,
+    "title": "AI Workspace: show cards for proposal kinds another plugin registers",
+    "url": "https://github.com/WordPress/ai/pull/1382",
+    "isDraft": true,
+    "author": "whyisjake",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "DIRTY",
+    "checkState": "FAILURE",
+    "updatedAt": "2026-12-03T17:24:26Z",
+    "issueLinks": [],
+    "issues": []
+  },
+  {
+    "id": "WordPress/ai#1418",
+    "repo": "WordPress/ai",
+    "number": 1418,
+    "title": "AI Request Logs: Show usage by plugin, theme, or core source",
+    "url": "https://github.com/WordPress/ai/pull/1418",
+    "isDraft": false,
+    "author": "HILAYTRIVEDI",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "DIRTY",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-12-03T17:26:08Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 348,
+        "source": "fallback-branch"
+      }
+    ],
+    "issues": [
+      348
+    ]
+  },
+  {
+    "id": "WordPress/ai#1419",
+    "repo": "WordPress/ai",
+    "number": 1419,
+    "title": "AI Request Logs: Warn when monthly token usage nears a limit",
+    "url": "https://github.com/WordPress/ai/pull/1419",
+    "isDraft": false,
+    "author": "HILAYTRIVEDI",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": "APPROVED",
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-12-03T07:24:04Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 348,
+        "source": "fallback-branch"
+      }
+    ],
+    "issues": [
+      348
+    ]
+  },
+  {
+    "id": "WordPress/ai#1430",
+    "repo": "WordPress/ai",
+    "number": 1430,
+    "title": "Add context caching and asynchronous AI job dispatching",
+    "url": "https://github.com/WordPress/ai/pull/1430",
+    "isDraft": false,
+    "author": "Vrishabhsk",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "DIRTY",
+    "checkState": "FAILURE",
+    "updatedAt": "2026-12-02T22:11:58Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 1132,
+        "source": "closing"
+      },
+      {
+        "repo": "WordPress/ai",
+        "number": 1219,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      1132,
+      1219
+    ]
+  },
+  {
+    "id": "WordPress/ai#1448",
+    "repo": "WordPress/ai",
+    "number": 1448,
+    "title": "Fix markdown contact links",
+    "url": "https://github.com/WordPress/ai/pull/1448",
+    "isDraft": true,
+    "author": "Infinite-Null",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "FAILURE",
+    "updatedAt": "2026-12-02T11:06:57Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 1447,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      1447
+    ]
+  },
+  {
+    "id": "WordPress/ai#1450",
+    "repo": "WordPress/ai",
+    "number": 1450,
+    "title": "Markdown Feeds: Keep the base URL's query and fragment off relative links",
+    "url": "https://github.com/WordPress/ai/pull/1450",
+    "isDraft": false,
+    "author": "dhrupo",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-12-01T19:44:25Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 1449,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      1449
+    ]
+  },
+  {
+    "id": "WordPress/ai#1452",
+    "repo": "WordPress/ai",
+    "number": 1452,
+    "title": "Markdown Feeds: Keep protocol-relative links",
+    "url": "https://github.com/WordPress/ai/pull/1452",
+    "isDraft": false,
+    "author": "dhrupo",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-12-01T19:44:39Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 1451,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      1451
+    ]
+  },
+  {
+    "id": "WordPress/ai#1476",
+    "repo": "WordPress/ai",
+    "number": 1476,
+    "title": "Fix/category parent matching",
+    "url": "https://github.com/WordPress/ai/pull/1476",
+    "isDraft": true,
+    "author": "Infinite-Null",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-12-04T17:37:27Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 1475,
+        "source": "closing"
+      }
+    ],
+    "issues": [
+      1475
+    ]
+  },
+  {
+    "id": "WordPress/ai#1483",
+    "repo": "WordPress/ai",
+    "number": 1483,
+    "title": "Experiment: Introduce Topic Pages with a Site Editor review workflow",
+    "url": "https://github.com/WordPress/ai/pull/1483",
+    "isDraft": false,
+    "author": "himanshupathak95",
+    "isBot": false,
+    "routine": false,
+    "reviewDecision": null,
+    "mergeStateStatus": "BLOCKED",
+    "checkState": "SUCCESS",
+    "updatedAt": "2026-12-04T15:37:32Z",
+    "issueLinks": [
+      {
+        "repo": "WordPress/ai",
+        "number": 1136,
+        "source": "fallback-branch"
+      }
+    ],
+    "issues": [
+      1136
+    ]
+  }
+]

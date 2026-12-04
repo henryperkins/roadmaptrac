@@ -1,22 +1,22 @@
 # WordPress AI — Open Issues Dossier (Companion Reference)
 
-**Refreshed December 3, 2026 (Chicago), saved December 4 at 03:48 UTC.** All **61 open `WordPress/ai` issues** have a card on Project #240. The board still marks closed embedding tracker #962 In progress, bringing the current sections to **62 plugin dossiers**. [Board](https://github.com/orgs/WordPress/projects/240) · [Roadmap](./wordpress-ai-roadmap.md) · [Delivery plan](./wordpress-ai-planned-work.md)
+**Refreshed December 4, 2026 (Chicago), saved at 20:59 UTC.** All **68 open WordPress/ai issues** have a card on Project #240 and a dossier below. The **69 current dossiers** include closed embedding tracker #962, still In progress. [Project #240](https://github.com/orgs/WordPress/projects/240) · [Roadmap](./wordpress-ai-roadmap.md) · [Delivery plan](./wordpress-ai-planned-work.md)
 
-Across all repositories, the board has **67 non-Done issue cards**. The five open provider cards account for the difference between 67 and 62. They are listed by repository in the roadmap appendix. Upstream repository issues appear as census counts and diffs in the radar. [All 67 issue cards](./wordpress-ai-roadmap.md#9-appendix--full-open-issue-tracker-67) · [Repository radar](./wordpress-ai-cross-repo-dependencies.md)
+The board has **73 non-Done issue cards** across all repositories. The other four are provider issues, listed in the [roadmap appendix](./wordpress-ai-roadmap.md#9-appendix--full-open-issue-tracker-73). The [repository radar](./wordpress-ai-cross-repo-dependencies.md) records upstream issue counts and the dated list of adjacent issues outside the board.
 
-Since November 1, 23 issues entered the plugin’s open census and 20 left. Four former active plugin dossiers moved to Done, 15 lost their board cards and closed #962 remains In progress. Eight plugin issues and one Anthropic provider issue moved between non-Done statuses. New dossiers include the December release tracker, the Workspace abilities review and the Markdown Feeds link defects.
+Seven plugin issues entered the open census since December 3. Six follow up on the Global AI Workspace review for 1.7.0. One asks for privacy-policy text for Comment Moderation and is in Triage. All 61 previously open plugin issues remain open. #1478 moved to To do for 1.8.0 and #1475 gained the Future Release milestone.
 
-Current metadata and notes come from the issue thread and the board. A linked open implementation appears only where GitHub supplies a `closingIssuesReferences` edge. Earlier dossier notes are dated and can be expanded for the original design and discussion.
+Current metadata comes from the board and issue census. Open implementations listed below have GitHub closing references. Earlier dossier notes are dated and expandable.
 
 | Board status | Plugin dossiers | Open on GitHub |
 | --- | --- | --- |
 | [In discussion / Needs decision](#in-discussion--needs-decision-15) | 15 | 15 |
 | [In progress](#in-progress-18) | 18 | 17 |
 | [Backlog](#backlog-3) | 3 | 3 |
-| [To do](#to-do-20) | 20 | 20 |
+| [To do](#to-do-27) | 27 | 27 |
 | [Triage](#triage-1) | 1 | 1 |
 | [Needs review](#needs-review-5) | 5 | 5 |
-| **Total** | **62** | **61** |
+| **Total** | **69** | **68** |
 
 ## In discussion / Needs decision (15)
 
@@ -795,7 +795,7 @@ The team discussion settled on explicit opt-in for admission. The remaining desi
 
 A category archive can contain years of reporting without an overview. Topic Pages would assemble a narrative guide and timeline from the site’s published material.
 
-The discussion narrowed the first experiment to preset blocks on qualifying category archives, starting with five public posts. A separate guide editor was deferred. [Issue #1136](https://github.com/WordPress/ai/issues/1136) · [Latest comment](https://github.com/WordPress/ai/issues/1136#issuecomment-6678198704)
+The discussion narrowed the first experiment to preset blocks on qualifying category archives, starting with five public posts. A separate guide editor was deferred. PR #1483 also matches this issue by branch name. GitHub supplies a closing reference from #1306. [Issue #1136](https://github.com/WordPress/ai/issues/1136) · [Latest comment](https://github.com/WordPress/ai/issues/1136#issuecomment-6678198704)
 
 **Open PRs with GitHub closing references** [#1306](https://github.com/WordPress/ai/pull/1306).
 
@@ -1011,7 +1011,7 @@ The plugin vendors PHP AI Client embedding support for older WordPress versions.
 
 Maintainers marked the removal blocked until WordPress 7.2 becomes the plugin’s minimum supported version. Earlier installations still need the compatibility path. [Issue #1364](https://github.com/WordPress/ai/issues/1364) · [Latest comment](https://github.com/WordPress/ai/issues/1364#issuecomment-6834790052)
 
-## To do (20)
+## To do (27)
 
 ### #32 — Add AI Playground interface (prompt testing & debug tools)
 
@@ -1477,17 +1477,87 @@ The issue asks contributors to disclose AI assistance when filing reports so tri
 
 The proposal would extend the disclosure already used for pull requests and link the WordPress AI guidelines. A maintainer agreed to add the field to the issue templates. [Issue #1477](https://github.com/WordPress/ai/issues/1477) · [Latest comment](https://github.com/WordPress/ai/issues/1477#issuecomment-7386550052)
 
-## Triage (1)
-
 ### #1478 — Consider moving AI Workspace Abilities to the upstream package
 
-**Board** Triage · **GitHub** OPEN · **Milestone** Future Release · **Assignees** — · **Updated** 2026-12-03 · **Comments** 1
+**Board** To do · **GitHub** OPEN · **Milestone** 1.8.0 · **Assignees** — · **Updated** 2026-12-04 · **Comments** 1
 
 **Labels** —
 
 The Workspace merge brought ten abilities into the plugin. The issue reviews which are generally useful enough to move to the shared WordPress Abilities package.
 
-The first discussion considers extending the existing content-query ability and which reads should remain Workspace-specific. The board places this in Triage with a Future Release milestone. [Issue #1478](https://github.com/WordPress/ai/issues/1478) · [Latest comment](https://github.com/WordPress/ai/issues/1478#issuecomment-7389435451)
+The first discussion considers extending the existing content-query ability and which reads should remain Workspace-specific. The board moved the review from Triage to To do and assigned it to 1.8.0. [Issue #1478](https://github.com/WordPress/ai/issues/1478) · [Latest comment](https://github.com/WordPress/ai/issues/1478#issuecomment-7389435451)
+
+### #1489 — Workspace: render rich text in previews
+
+**Board** To do · **GitHub** OPEN · **Milestone** 1.7.0 · **Assignees** — · **Updated** 2026-12-04 · **Comments** 0
+
+**Labels** Help Wanted
+
+Workspace post previews can display block comments where a reviewer expects to see the post’s formatted text.
+
+The issue asks for rich-text rendering in the preview so a reviewer can read the post in the conversation. [Issue #1489](https://github.com/WordPress/ai/issues/1489)
+
+### #1490 — Workspace: support new tab links when they will take you away form Workspace
+
+**Board** To do · **GitHub** OPEN · **Milestone** 1.7.0 · **Assignees** — · **Updated** 2026-12-04 · **Comments** 0
+
+**Labels** Help Wanted
+
+Following a post preview or a link elsewhere in the admin can take someone away from the current Workspace conversation.
+
+The issue proposes opening those destinations in a new tab and marking the links with the corresponding icon. [Issue #1490](https://github.com/WordPress/ai/issues/1490)
+
+### #1491 — Workspace: polish UI around proposals, reviews, paragraphs
+
+**Board** To do · **GitHub** OPEN · **Milestone** 1.7.0 · **Assignees** — · **Updated** 2026-12-04 · **Comments** 0
+
+**Labels** Help Wanted
+
+Workspace testing surfaced confusion about proposed changes and their reviews. Paragraphs in chat responses can also run together.
+
+The issue asks contributors to exercise proposal and review flows with multiline responses, then use those observations to improve the controls and spacing. [Issue #1491](https://github.com/WordPress/ai/issues/1491)
+
+### #1492 — Workspace: explore ways to reduce token usage
+
+**Board** To do · **GitHub** OPEN · **Milestone** 1.7.0 · **Assignees** — · **Updated** 2026-12-04 · **Comments** 0
+
+**Labels** Help Wanted
+
+A reviewer observed high token consumption even for small Workspace tasks.
+
+The issue asks the team to investigate ways to reduce usage. The thread gives no measured baseline or reduction target. [Issue #1492](https://github.com/WordPress/ai/issues/1492)
+
+### #1493 — Workspace: clarify and standardize branding
+
+**Board** To do · **GitHub** OPEN · **Milestone** 1.7.0 · **Assignees** — · **Updated** 2026-12-04 · **Comments** 0
+
+**Labels** Help Wanted
+
+The interface uses both “AI Workspace” and “Workspace,” and its experiment description leaves the purpose unclear.
+
+The issue asks for consistent naming and a shorter description. The contributor discusses “Workspace” and “Wordspace” as possible names. [Issue #1493](https://github.com/WordPress/ai/issues/1493)
+
+### #1494 — Workspace: update Audit Content starter prompt
+
+**Board** To do · **GitHub** OPEN · **Milestone** 1.7.0 · **Assignees** — · **Updated** 2026-12-04 · **Comments** 0
+
+**Labels** Help Wanted
+
+The Audit Content starter prompt assumes the site has posts tagged Updates, published in 2023 and missing a featured image. That sample can return nothing useful on other sites.
+
+The issue asks for a more generally applicable audit prompt. The wording is still open. [Issue #1494](https://github.com/WordPress/ai/issues/1494)
+
+## Triage (1)
+
+### #1488 — Comment Moderation and the suggested privacy policy text
+
+**Board** Triage · **GitHub** OPEN · **Milestone** — · **Assignees** — · **Updated** 2026-12-04 · **Comments** 0
+
+**Labels** —
+
+The reporter says Comment Moderation sends the comment text and the author’s name to the configured AI provider. They ask for suggested privacy-policy wording that explains this to site owners.
+
+The request proposes using WordPress’s privacy-policy text hook when moderation is enabled. It is in Triage with no milestone. [Issue #1488](https://github.com/WordPress/ai/issues/1488)
 
 ## Needs review (5)
 
@@ -1499,7 +1569,7 @@ The first discussion considers extending the existing content-query ability and 
 
 First-time users need to connect a provider, choose features and find where to try them. The issue asks how to guide someone with little technical background through those steps.
 
-The Wapuu-guided settings proposal is one of three decisions on the December release checklist. It groups features by use case and links the user to a first action. Its checks pass, with no recorded review decision. [Issue #994](https://github.com/WordPress/ai/issues/994) · [Latest comment](https://github.com/WordPress/ai/issues/994#issuecomment-6836884523)
+The Wapuu-guided settings proposal is one of three decisions on the December release checklist. It groups features by use case and links the user to a first action. Its check rollup is pending, with no recorded review decision. [Issue #994](https://github.com/WordPress/ai/issues/994) · [Latest comment](https://github.com/WordPress/ai/issues/994#issuecomment-6836884523)
 
 **Open PRs with GitHub closing references** [#1365](https://github.com/WordPress/ai/pull/1365).
 
@@ -1603,19 +1673,39 @@ The implementation is approved with passing checks, and GitHub reports it as BLO
 
 ### #1475 — Content Classification: accepting a category suggestion can assign a same-name category under the wrong parent
 
-**Board** Needs review · **GitHub** OPEN · **Milestone** — · **Assignees** Infinite-Null · **Updated** 2026-12-03 · **Comments** 0
+**Board** Needs review · **GitHub** OPEN · **Milestone** Future Release · **Assignees** Infinite-Null · **Updated** 2026-12-04 · **Comments** 0
 
 **Labels** [Type] Bug
 
 When two parent categories have children with the same name, accepting a classification suggestion can select the wrong child. The error persists after saving the post.
 
-The proposed fix must match both the category name and its parent. The issue has no milestone, while its draft closing PR is assigned to 1.6.0. [Issue #1475](https://github.com/WordPress/ai/issues/1475)
+The proposed fix must match both the category name and its parent. The issue and its draft closing PR #1476 are both assigned to Future Release. [Issue #1475](https://github.com/WordPress/ai/issues/1475)
 
 **Open PRs with GitHub closing references** [#1476](https://github.com/WordPress/ai/pull/1476).
 
 ## Recently board-Done (since the 2026-06-15 snapshot)
 
-**96 retained plugin dossiers** include the 82 recorded through November 1, four that moved from active sections and ten first captured as Done in December. The four transitions are #189, #282, #1079 and #1203. The Workspace merge closed three of them. [Workspace PR #1004](https://github.com/WordPress/ai/pull/1004)
+**98 retained plugin dossiers** include the 96 recorded through December 3. Issues #1479 and #1484 both opened and closed between captures and first appeared on the board already Done. Their fixes are in the 1.6.0 milestone.
+
+### #1479 — Alt Text Generation: Errors are not visible in the Media Editor modal or route
+
+**Board** Done · **GitHub** CLOSED (completed) · **Milestone** 1.6.0 · **Assignees** yogeshbhutkar · **Closed (UTC)** 2026-12-04 · **Comments** 0
+
+**Labels** [Type] Bug
+
+When alt-text generation failed in the experimental Media Editor, the modal could hide the error and the standalone route could fail to show it. The merged fix makes the failure visible where a user can act on it. [Issue #1479](https://github.com/WordPress/ai/issues/1479)
+
+**Merged PRs with GitHub closing references** [#1480](https://github.com/WordPress/ai/pull/1480).
+
+### #1484 — AI Request Logging: Undefined array key 0 when operation filter has a leading comma
+
+**Board** Done · **GitHub** CLOSED (completed) · **Milestone** 1.6.0 · **Assignees** Pranjal1423 · **Closed (UTC)** 2026-12-04 · **Comments** 0
+
+**Labels** [Type] Bug
+
+A leading comma in the request log’s operation filter could leave a missing array index and generate a PHP warning. The merged fix handles empty entries when parsing that filter. [Issue #1484](https://github.com/WordPress/ai/issues/1484)
+
+**Merged PRs with GitHub closing references** [#1487](https://github.com/WordPress/ai/pull/1487).
 
 ### #189 — Explore an admin Site Agent for executing WordPress actions
 
@@ -3464,6 +3554,7 @@ gh issue view 1470 --repo WordPress/ai --json number,title,body,state,labels,mil
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | Added the seven newly open issues #1488–#1494 and updated #1475, #1478 and the check state for #994’s implementation. All 68 open plugin issues have current dossiers. Closed #962 brings the active section to 69. The merged fixes for #1479 and #1484 bring the retained Done dossiers to 98. The 33 removed-board references remain available. |
 | 2026-12-03 | Against November 1, 23 plugin issues entered the open census and 20 left. All 61 open issues have cards. The 62 active plugin dossiers include closed #962, still In progress. Four November dossiers moved to Done and ten plugin issues were first captured Done, bringing retained Done dossiers to 96. Fifteen former active plugin cards disappeared, bringing removed-board references to 33. All 82 prior Done dossiers and 18 prior removed-board references are retained. |
 | 2026-11-01 | **Full board/dossier refresh.** Active board issue cards **65 → 60** = **58 plugin issues + 2 provider issues**; issue coverage **58/58**. Added **19 new open plugin dossiers**; moved **9** to retained board-Done and **16** to removed references; added **11** newly carded closed dossiers, yielding **82 retained Done / 18 removed references**. Deep active dossiers cover the **58 plugin issues**; provider cards remain summarized in the board/delivery views. Updated current metadata, 14 issue-status moves and authoritative closing implementations; old narrative is explicitly dated. #1238 → #1188 remains fallback-branch only. Plugin **1.5.0** shipped; release issue #1236 remains open; C2PA verification/signing blockers and Core #1241 sync captured. Full strict audit exits **2** for eight unexplained PRs, not missing issues. Four repository censuses and 16 required dependencies validate. Syntax, eight offline suites and live dependency smoke pass; 14 normal-mode snapshots saved. Second pass corrected dossier scope and the issue-read command; fresh data exactly matches those snapshots. |
 | 2026-09-23 | Live Project #240 refresh vs the 2026-08-26 baseline — **a month of delivery, and the first dossier reshuffle since 1.3.0 shipped.** Non-Done issue cards **56 → 65**: In discussion **17 → 16**, In progress **14 → 20**, Backlog **7 → 6**, To do **5 → 3**, Triage **9 → 16**, Needs review **4** (membership changed). **Section moves:** #27 To do → In discussion (the August commitment reversed; still no PR); #962 In progress → In discussion after #975/#976 merged; #923 In discussion → In progress and Future Release → **1.5.0**, with **#961 now a `closing` link** (+3,224/13 files, still unapproved); #282 Backlog → In progress behind **#1004** (the AI Workspace, +25,745/−33 across 91 files, `Closes #282`); #600 To do → In progress (PR #985, `CHANGES_REQUESTED`); #732 Needs review → In progress and **1.4.0 → 1.6.0**; #338 In progress → Needs review and Future Release → **1.5.0** (PR #929 checks SUCCESS → FAILURE); #970 In progress → Needs review (PR #973 `CHANGES_REQUESTED` → **APPROVED**, checks SUCCESS → FAILURE). **Milestone-only:** #875 and #660 **1.4.0 → 1.6.0**; #933 **1.4.0 → Future Release** (PR #935 still green and unapproved since 2026-08-19); #23 **1.2.0 → 1.3.0**; #971 unmilestoned → Future Release, assigned WouterP0lman; #448 assigned jorgefilipecosta, and de-carded draft PR #224 still closes it. **Left the open set:** #791 Done via #1029; #514 shipped via merged #681 and was **de-carded from Needs review without a Done status**; #262 closed `COMPLETED` as already delivered in 0.9.0 via #486 (follow-up #995/#1001) and de-carded the same way. **`php-ai-client#242` de-carded** — the closed-upstream straggler is gone; #274 merged 2026-08-31 and shipped in php-ai-client 1.5.0. **Thirteen new open dossiers:** #979 (more translation blocks, PR #1009, 1.5.0), #1003 (workspace tools from the Abilities API, PR #1014), #1032 (HTTP 4xx/5xx logged as success, PR #1040, 1.4.0), #1037 (embeddings docs — **empty body**, PR #1042), #1052/#1054 (Show template skips post content in Editorial Notes and Summarization; #1054 is the latest board touch, 2026-09-22 16:42 UTC), #994 (onboarding), #1006 (workspace failure/replay policies), #1012 (Key Encryption onto `ericmann/secrets-api` after the vendored repo was archived), #1016 (Abilities Explorer → DataViews, assigned jorgefilipecosta), #1036 (background sync — **empty body**, and PR #1041 does not close it), #1048 (Settings › General save writes `admin_email` as NULL), #1017 (AI custom-block creation, from the Telex line). **Recently board-Done also gained** #980 (guidelines in translation, #987), #981 (default languages, #986), #1021 (deactivation tests, #1022), #1030 (decorative images, #1031), #1034 (accordion focus, #1035), and **#1024 — closed `NOT_PLANNED` while the board says Done**, with #1028 closed unmerged. **#689's PR #735 was closed unmerged.** Board issue coverage **64 of 64**. |

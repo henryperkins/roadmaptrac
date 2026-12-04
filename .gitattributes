@@ -20,3 +20,6 @@
 *.json  text eol=lf
 *.jsonl text eol=lf
 *.md    text eol=lf
+
+# Preserve PDF bytes and cross-reference offsets across checkouts.
+*.pdf   binary
