@@ -1,82 +1,80 @@
 # WordPress AI — Cross-Repo Dependencies & Repository Radar
 
-**Refreshed December 13, 2026 (Chicago), captured at 10:54:11 UTC.** This edition covers four full repository censuses, the 16-item dependency watchlist and a separate inventory of provider and shared-package issues. [Roadmap](./wordpress-ai-roadmap.md) · [Repository registry](./wp-ai-roadmap-repositories.json) · [Dependency registry](./wp-ai-roadmap-dependencies.json)
+**Refreshed December 14, 2026 (Chicago), captured December 15 at 04:15:33 UTC.** This edition covers four full repository censuses, the 16-item dependency watchlist and a separate inventory of provider and shared-package issues. [Roadmap](./wordpress-ai-roadmap.md) · [Repository registry](./wp-ai-roadmap-repositories.json) · [Dependency registry](./wp-ai-roadmap-dependencies.json)
 
 ## Full-Repository PR/Issue/Release Census
 
 | Repository | Open PRs | Open issues | Latest stable release | Published (UTC) |
 | --- | --- | --- | --- | --- |
-| [WordPress/ai](https://github.com/WordPress/ai) | 41 | 70 | [1.6.0](https://github.com/WordPress/ai/releases/tag/1.6.0) | 2026-12-07 |
+| [WordPress/ai](https://github.com/WordPress/ai) | 39 | 70 | [1.6.0](https://github.com/WordPress/ai/releases/tag/1.6.0) | 2026-12-07 |
 | [WordPress/php-ai-client](https://github.com/WordPress/php-ai-client) | 36 | 38 | [1.5.1](https://github.com/WordPress/php-ai-client/releases/tag/1.5.1) | 2026-10-28 |
 | [WordPress/mcp-adapter](https://github.com/WordPress/mcp-adapter) | 38 | 67 | [v0.7.3](https://github.com/WordPress/mcp-adapter/releases/tag/v0.7.3) | 2026-12-10 |
 | [WordPress/abilities-api](https://github.com/WordPress/abilities-api) | 14 | 8 | [v0.4.0](https://github.com/WordPress/abilities-api/releases/tag/v0.4.0) | 2025-10-30 |
 
-### Changes since December 4
+### Changes since December 13
 
 “Entered” and “left” compare open records at the two capture times. Readiness changes cover a PR’s draft, review, merge and check fields. Issue metadata changes include labels, milestone and assignees.
 
 | Repository | PRs entered / left | PR readiness changed | Issues entered / left | Issue metadata changed | New release records |
 | --- | --- | --- | --- | --- | --- |
-| WordPress/ai | 18 / 3 | 7 | 6 / 4 | 7 | 1 |
-| WordPress/php-ai-client | 0 / 0 | 0 | 1 / 0 | 0 | 0 |
-| WordPress/mcp-adapter | 4 / 5 | 4 | 2 / 2 | 0 | 1 |
+| WordPress/ai | 2 / 4 | 4 | 3 / 3 | 1 | 0 |
+| WordPress/php-ai-client | 0 / 0 | 0 | 0 / 0 | 0 | 0 |
+| WordPress/mcp-adapter | 0 / 0 | 1 | 0 / 0 | 0 | 0 |
 | WordPress/abilities-api | 0 / 0 | 0 | 0 / 0 | 0 | 0 |
 
-**WordPress AI.** Six issues entered and four closed, bringing the open count to 70. The plugin shipped 1.6.0 with guided setup, Workspace, shared abilities and Content Gap Suggestions. The milestone is closed. The tracker is still open on a Done card. The repository has 41 open PRs, up from 26. [Release](https://github.com/WordPress/ai/releases/tag/1.6.0) · [Tracker](https://github.com/WordPress/ai/issues/1470) · [Milestone](https://github.com/WordPress/ai/milestone/25)
+**WordPress AI.** Three new open issues replaced three that closed. PRs #1543 and #1544 entered while #1342, #1419, #1501 and #1508 merged, taking the open PR count from 41 to 39. Three of those merged PRs closed the departing issues. The clock-sensitive queue test issue and its closing PR opened and closed within the window. Issue #1423 gained an assignee and stayed in Future Release. The latest stable release is 1.6.0, and its tracker remains open on a Done card. [PR comparisons](./wordpress-ai-planned-work.md#board-vs-repo-pr-coverage) · [Queue test](https://github.com/WordPress/ai/issues/1539) · [Markdown Feeds](https://github.com/WordPress/ai/issues/1423) · [Release tracker](https://github.com/WordPress/ai/issues/1470) · [Milestone](https://github.com/WordPress/ai/milestone/25)
 
-**PHP AI Client.** New issue #311 requests a more detailed breakdown of usage, including cached tokens and per-modality units, to support pricing. Its 38 open issues and 36 open PRs include the streaming work needed by Workspace. [Usage breakdown](https://github.com/WordPress/php-ai-client/issues/311) · [Client streaming](https://github.com/WordPress/php-ai-client/pull/255) · [Workspace streaming](https://github.com/WordPress/ai/pull/1083)
+**PHP AI Client.** Open membership, compared metadata and releases are unchanged at 36 PRs, 38 issues and stable 1.5.1. Client streaming remains an open dependency of Workspace streaming. [Client streaming](https://github.com/WordPress/php-ai-client/pull/255) · [Workspace streaming](https://github.com/WordPress/ai/pull/1083)
 
-**MCP Adapter.** The open-issue count stayed at 67. Issues #488 and #495 entered the census while #113 and #464 left it. Release v0.7.3 shipped December 10 with WordPress 7.2 compatibility updates, mapping of the Core open-world annotation, cache fixes for long-running STDIO sessions and consistent resource-read arrays. [Version policy](https://github.com/WordPress/mcp-adapter/issues/488) · [Prompt errors](https://github.com/WordPress/mcp-adapter/issues/495) · [Resources](https://github.com/WordPress/mcp-adapter/issues/113) · [Annotation](https://github.com/WordPress/mcp-adapter/issues/464) · [Release notes](https://github.com/WordPress/mcp-adapter/releases/tag/v0.7.3)
+**MCP Adapter.** Open membership is unchanged at 38 PRs and 67 issues. PR #494, which handles callback errors, went from failing checks to passing and now requires review. Stable v0.7.3 shipped December 10. [Callback errors](https://github.com/WordPress/mcp-adapter/pull/494) · [Release notes](https://github.com/WordPress/mcp-adapter/releases/tag/v0.7.3)
 
 ### The original Abilities API repository is archived
 
-GitHub reports WordPress/abilities-api as archived since February 5, 2026 at 01:20:34 UTC. The API moved into Core and Gutenberg. Its 14 open PRs, eight open issues and v0.4.0 release are historical records. WordPress AI 1.6.0 uses the separate WordPress/abilities Composer package. [Archive](https://github.com/WordPress/abilities-api) · [Shared package](https://github.com/WordPress/abilities) · [Integration](https://github.com/WordPress/ai/pull/1333)
+GitHub metadata reports `isArchived: true` and `archivedAt: 2026-02-05T01:20:34Z` for WordPress/abilities-api. The API moved into Core and Gutenberg. Its census is unchanged at 14 open PRs, eight open issues and stable v0.4.0, all historical records. WordPress AI 1.6.0 uses the separate WordPress/abilities Composer package. [Archive](https://github.com/WordPress/abilities-api) · [Shared package](https://github.com/WordPress/abilities) · [Integration](https://github.com/WordPress/ai/pull/1333)
 
 ### Board issue and PR coverage
 
-**All 70 open plugin issues have board cards.** The active issue tables cover 69 open plugin issues, one closed plugin tracker and three open provider issues. Open tracker [#1470](https://github.com/WordPress/ai/issues/1470) is Done. Closed tracker [#962](https://github.com/WordPress/ai/issues/962) is In progress. The three upstream censuses have 113 open issues combined. Two of the eight archived issues also appear in the watchlist. [Issue coverage](./wordpress-ai-roadmap.md#issue-coverage-since-december-4)
+**All 70 open plugin issues have board cards.** The active issue tables cover 69 open plugin issues, one closed plugin tracker and three open provider issues. Open tracker [#1470](https://github.com/WordPress/ai/issues/1470) is Done. Closed tracker [#962](https://github.com/WordPress/ai/issues/962) is In progress. The three upstream censuses have 113 open issues combined. Two of the eight archived issues also appear in the watchlist. [Issue coverage](./wordpress-ai-roadmap.md#issue-coverage-since-december-13)
 
-Of **41 open plugin PRs**, ten have direct cards and 20 map to board issues. None is routine or linked only to an off-board issue. Strict validation reports eleven unexplained PRs. Test tracker [#1524](https://github.com/WordPress/ai/issues/1524) lists nine of them by number, without closing references. The other two are [#1332](https://github.com/WordPress/ai/pull/1332) and [#1529](https://github.com/WordPress/ai/pull/1529). [PR register](./wordpress-ai-planned-work.md#board-vs-repo-pr-coverage)
+Of **39 open plugin PRs**, ten have direct cards and 17 map to board issues through GitHub closing references. None is routine or linked only to an off-board issue. Strict validation reports twelve unexplained PRs. Test tracker [#1524](https://github.com/WordPress/ai/issues/1524) lists nine of them by number, without closing references. The others are [#1332](https://github.com/WordPress/ai/pull/1332), [#1529](https://github.com/WordPress/ai/pull/1529) and [#1544](https://github.com/WordPress/ai/pull/1544). [PR register](./wordpress-ai-planned-work.md#board-vs-repo-pr-coverage)
 
 ### Provider release trackers
 
-The three provider releases below are published. Each tracker and its repository milestone are closed, with zero open issues and PRs in those milestones. The active provider issues have their own version assignments. The checklists still show build verification and handbook updates as unchecked. The Anthropic tracker also leaves its push step unchecked.
+The three provider releases below are published. Each tracker is closed on GitHub and Done on the board, and its repository milestone has zero open issues or PRs. The checklists still show build verification and handbook updates as unchecked. The Anthropic tracker also leaves its push step unchecked. Active provider issues have separate milestone assignments.
 
 | Provider release | Published (UTC) | Release evidence | Implementation decisions |
 | --- | --- | --- | --- |
 | [Anthropic 1.0.6](https://github.com/WordPress/ai-provider-for-anthropic/releases/tag/1.0.6) | 2026-12-03 | [Tracker](https://github.com/WordPress/ai-provider-for-anthropic/issues/61) · [Milestone](https://github.com/WordPress/ai-provider-for-anthropic/milestone/6) | PR [#60](https://github.com/WordPress/ai-provider-for-anthropic/pull/60) merged. PRs [#57](https://github.com/WordPress/ai-provider-for-anthropic/pull/57) and [#19](https://github.com/WordPress/ai-provider-for-anthropic/pull/19) moved to 1.1.0. Both pass checks, have requested changes and are blocked. |
 | [Google 1.3.1](https://github.com/WordPress/ai-provider-for-google/releases/tag/1.3.1) | 2026-12-04 | [Tracker](https://github.com/WordPress/ai-provider-for-google/issues/61) · [Milestone](https://github.com/WordPress/ai-provider-for-google/milestone/7) | PR [#60](https://github.com/WordPress/ai-provider-for-google/pull/60) merged. PRs [#37](https://github.com/WordPress/ai-provider-for-google/pull/37) and [#38](https://github.com/WordPress/ai-provider-for-google/pull/38) moved to 1.4.0. Both pass checks. [#37](https://github.com/WordPress/ai-provider-for-google/pull/37) has conflicts and [#38](https://github.com/WordPress/ai-provider-for-google/pull/38) is blocked with requested changes. |
-| [OpenAI 1.3.1](https://github.com/WordPress/ai-provider-for-openai/releases/tag/1.3.1) | 2026-12-07 | [Tracker](https://github.com/WordPress/ai-provider-for-openai/issues/67) · [Milestone](https://github.com/WordPress/ai-provider-for-openai/milestone/7) | PR [#65](https://github.com/WordPress/ai-provider-for-openai/pull/65) merged. Tracker [#67](https://github.com/WordPress/ai-provider-for-openai/issues/67) moved from Needs review to Done this window. |
+| [OpenAI 1.3.1](https://github.com/WordPress/ai-provider-for-openai/releases/tag/1.3.1) | 2026-12-07 | [Tracker](https://github.com/WordPress/ai-provider-for-openai/issues/67) · [Milestone](https://github.com/WordPress/ai-provider-for-openai/milestone/7) | PR [#65](https://github.com/WordPress/ai-provider-for-openai/pull/65) merged. The tracker records passing Plugin Check and CI, with the local build verification box still unchecked. |
 
 ### Open issues outside the board
 
-At **10:51:16 UTC on December 13**, the three provider repositories and the shared WordPress/abilities package had 18 open issues. Comparing each repository and issue number with the full 381-card board found three on the board and **15 outside it**. The three board issues are Anthropic [#3](https://github.com/WordPress/ai-provider-for-anthropic/issues/3), Google [#32](https://github.com/WordPress/ai-provider-for-google/issues/32) and OpenAI [#51](https://github.com/WordPress/ai-provider-for-openai/issues/51). The seven off-board provider issues and eight shared-package issues below form a supplemental inventory, separate from the censuses and watchlist.
+Observed **December 15 from 04:14:04 to 04:14:07 UTC** in the December 14 Chicago edition. WordPress/ai-provider-for-anthropic, WordPress/ai-provider-for-google, WordPress/ai-provider-for-openai and WordPress/abilities had 16 open issues in total. Comparing each repository and issue number with the full 383-card board found three on the board and **13 outside it**. The three matches are Anthropic [#3](https://github.com/WordPress/ai-provider-for-anthropic/issues/3), Google [#32](https://github.com/WordPress/ai-provider-for-google/issues/32) and OpenAI [#51](https://github.com/WordPress/ai-provider-for-openai/issues/51). The supplemental inventory comprises seven off-board provider issues and six shared-package issues.
 
-Since December 4 the inventory gained Anthropic user profiles [#66](https://github.com/WordPress/ai-provider-for-anthropic/issues/66), OpenAI speech migration [#69](https://github.com/WordPress/ai-provider-for-openai/issues/69) and shared registration order [#63](https://github.com/WordPress/abilities/issues/63). Shared-package issues [#1](https://github.com/WordPress/abilities/issues/1), [#14](https://github.com/WordPress/abilities/issues/14), [#20](https://github.com/WordPress/abilities/issues/20), [#38](https://github.com/WordPress/abilities/issues/38), [#44](https://github.com/WordPress/abilities/issues/44) left the open list. [Previous inventory](https://github.com/henryperkins/roadmaptrac/blob/d9711052e8cf2745d20ebf757413e5e9d9195b0c/wordpress-ai-cross-repo-dependencies.md#open-issues-outside-the-board)
+Since December 13 the inventory gained Google [#65](https://github.com/WordPress/ai-provider-for-google/issues/65), which reports a 404 when a retired model is selected by default. Plugin issue [#1542](https://github.com/WordPress/ai/issues/1542) refers to the same provider failure when Workspace ignores the preferred text model. Anthropic [#59](https://github.com/WordPress/ai-provider-for-anthropic/issues/59) and shared-package issues [#43](https://github.com/WordPress/abilities/issues/43) and [#63](https://github.com/WordPress/abilities/issues/63) closed. [December 13 inventory](https://github.com/henryperkins/roadmaptrac/blob/c62aebf6a4adc9e267f831f4d4da136fd11d9936/wordpress-ai-cross-repo-dependencies.md#open-issues-outside-the-board)
 
 | Repository | Open issue | Title |
 | --- | --- | --- |
 | WordPress/ai-provider-for-anthropic | [#16](https://github.com/WordPress/ai-provider-for-anthropic/issues/16) | Request Authentication failures during image generation requests |
 | WordPress/ai-provider-for-anthropic | [#33](https://github.com/WordPress/ai-provider-for-anthropic/issues/33) | Prompt caching is unreachable, and cache token usage is silently summed into inputTokens |
 | WordPress/ai-provider-for-anthropic | [#38](https://github.com/WordPress/ai-provider-for-anthropic/issues/38) | Citations are never requested, and would be discarded on arrival |
-| WordPress/ai-provider-for-anthropic | [#59](https://github.com/WordPress/ai-provider-for-anthropic/issues/59) | Use the SDK's prepareFunctionParametersForRequest() hook when building tool schemas |
 | WordPress/ai-provider-for-anthropic | [#66](https://github.com/WordPress/ai-provider-for-anthropic/issues/66) | Support Anthropic user profiles (`anthropic-user-profile-id` header) |
+| WordPress/ai-provider-for-google | [#65](https://github.com/WordPress/ai-provider-for-google/issues/65) | Requests fail with 404 because retired model gemini-4-argon is listed and chosen as the default |
 | WordPress/ai-provider-for-openai | [#30](https://github.com/WordPress/ai-provider-for-openai/issues/30) | Add ChatGPT Codex OAuth provider |
 | WordPress/ai-provider-for-openai | [#69](https://github.com/WordPress/ai-provider-for-openai/issues/69) | Migrate OpenAI text-to-speech before the January 6, 2027 shutdown |
 | WordPress/abilities | [#13](https://github.com/WordPress/abilities/issues/13) | Low-privileged user content reaches privileged agents unmarked; escalation sinks have no package-level guard |
 | WordPress/abilities | [#17](https://github.com/WordPress/abilities/issues/17) | TRACKING: Core abilities in WP 7.2 & Beyond |
-| WordPress/abilities | [#43](https://github.com/WordPress/abilities/issues/43) | Pin @wordpress/env in CI instead of resolving latest on every run |
 | WordPress/abilities | [#47](https://github.com/WordPress/abilities/issues/47) | Better enforce core fidelity for canonical backports |
 | WordPress/abilities | [#53](https://github.com/WordPress/abilities/issues/53) | Docs: make the local development setup easier to find, and refresh the bridge README |
 | WordPress/abilities | [#54](https://github.com/WordPress/abilities/issues/54) | Registration gating in `register_all()` applies unevenly |
 | WordPress/abilities | [#56](https://github.com/WordPress/abilities/issues/56) | Package releases include test and config files |
-| WordPress/abilities | [#63](https://github.com/WordPress/abilities/issues/63) | Registrar claims ability names before host/plugin registrars can run |
 
 ## Dependency Watchlist
 
-All 16 required IDs resolved. Gutenberg accounts for eleven (six open, two closed and three merged) and the archived Abilities API accounts for five (two open and three closed). The combined split is **8 OPEN, 5 CLOSED, 3 MERGED, 0 UNKNOWN**. Membership, state, milestone and title matched December 4. Only the update time on the [Media Editor issue](https://github.com/WordPress/gutenberg/issues/72734) changed, on December 8.
+All 16 required IDs resolved and matched the registry. Gutenberg accounts for eleven (six open, two closed and three merged) and the archived Abilities API accounts for five (two open and three closed). The combined split is **8 OPEN, 5 CLOSED, 3 MERGED, 0 UNKNOWN**. Membership, state, milestone, title and update times matched December 13.
 
-**Admin flicker has a new upstream dependency.** A maintainer marked plugin [#741](https://github.com/WordPress/ai/issues/741#issuecomment-7521271712) blocked until the Boot fix merges and the updated package is available. [Gutenberg issue #88242](https://github.com/WordPress/gutenberg/issues/88242) and [PR #88243](https://github.com/WordPress/gutenberg/pull/88243) are open. The PR requires review. These are additional references outside the registered watchlist. Its existing DataViews entry covers an earlier fix.
+**Admin flicker is still waiting on the Boot fix.** A maintainer marked plugin [#741](https://github.com/WordPress/ai/issues/741#issuecomment-7521271712) blocked until the Boot fix merges and the updated package is available. [Gutenberg issue #88242](https://github.com/WordPress/gutenberg/issues/88242) and [PR #88243](https://github.com/WordPress/gutenberg/pull/88243) are open. The PR requires review. These references are outside the registered watchlist. Its DataViews entry covers an earlier fix.
 
 | Dependency | Title | Type | State | Milestone | Theme | Plugin issue refs | Updated (UTC) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -103,12 +101,12 @@ Abilities API issues #38 and #84 also appear in the eight open issues from the a
 
 | Repository | Open PRs | Open issues | Release records |
 | --- | --- | --- | --- |
-| WordPress/ai | [PRs](./.wp-ai-roadmap-snapshots/prs-WordPress-ai-20261213T105411Z.json) | [Issues](./.wp-ai-roadmap-snapshots/issues-WordPress-ai-20261213T105411Z.json) | [Releases](./.wp-ai-roadmap-snapshots/releases-WordPress-ai-20261213T105411Z.json) |
-| WordPress/php-ai-client | [PRs](./.wp-ai-roadmap-snapshots/prs-WordPress-php-ai-client-20261213T105411Z.json) | [Issues](./.wp-ai-roadmap-snapshots/issues-WordPress-php-ai-client-20261213T105411Z.json) | [Releases](./.wp-ai-roadmap-snapshots/releases-WordPress-php-ai-client-20261213T105411Z.json) |
-| WordPress/mcp-adapter | [PRs](./.wp-ai-roadmap-snapshots/prs-WordPress-mcp-adapter-20261213T105411Z.json) | [Issues](./.wp-ai-roadmap-snapshots/issues-WordPress-mcp-adapter-20261213T105411Z.json) | [Releases](./.wp-ai-roadmap-snapshots/releases-WordPress-mcp-adapter-20261213T105411Z.json) |
-| WordPress/abilities-api | [PRs](./.wp-ai-roadmap-snapshots/prs-WordPress-abilities-api-20261213T105411Z.json) | [Issues](./.wp-ai-roadmap-snapshots/issues-WordPress-abilities-api-20261213T105411Z.json) | [Releases](./.wp-ai-roadmap-snapshots/releases-WordPress-abilities-api-20261213T105411Z.json) |
+| WordPress/ai | [PRs](./.wp-ai-roadmap-snapshots/prs-WordPress-ai-20261215T041533Z.json) | [Issues](./.wp-ai-roadmap-snapshots/issues-WordPress-ai-20261215T041533Z.json) | [Releases](./.wp-ai-roadmap-snapshots/releases-WordPress-ai-20261215T041533Z.json) |
+| WordPress/php-ai-client | [PRs](./.wp-ai-roadmap-snapshots/prs-WordPress-php-ai-client-20261215T041533Z.json) | [Issues](./.wp-ai-roadmap-snapshots/issues-WordPress-php-ai-client-20261215T041533Z.json) | [Releases](./.wp-ai-roadmap-snapshots/releases-WordPress-php-ai-client-20261215T041533Z.json) |
+| WordPress/mcp-adapter | [PRs](./.wp-ai-roadmap-snapshots/prs-WordPress-mcp-adapter-20261215T041533Z.json) | [Issues](./.wp-ai-roadmap-snapshots/issues-WordPress-mcp-adapter-20261215T041533Z.json) | [Releases](./.wp-ai-roadmap-snapshots/releases-WordPress-mcp-adapter-20261215T041533Z.json) |
+| WordPress/abilities-api | [PRs](./.wp-ai-roadmap-snapshots/prs-WordPress-abilities-api-20261215T041533Z.json) | [Issues](./.wp-ai-roadmap-snapshots/issues-WordPress-abilities-api-20261215T041533Z.json) | [Releases](./.wp-ai-roadmap-snapshots/releases-WordPress-abilities-api-20261215T041533Z.json) |
 
-[Board cards](./.wp-ai-roadmap-snapshots/proj240-20261213T105411Z.json) · [All 16 dependency records](./.wp-ai-roadmap-snapshots/wordpress-ai-cross-repo-dependencies-20261213T105411Z.json)
+[Board cards](./.wp-ai-roadmap-snapshots/proj240-20261215T041533Z.json) · [All 16 dependency records](./.wp-ai-roadmap-snapshots/wordpress-ai-cross-repo-dependencies-20261215T041533Z.json)
 
 ## Refresh Notes
 
@@ -136,7 +134,7 @@ Run the repository-only path for the primary plugin and all full-census reposito
 
 Use `--save` on the normal refresh to persist the dependency snapshot plus independent `prs-<owner>-<repo>-*.json`, `issues-<owner>-<repo>-*.json`, and `releases-<owner>-<repo>-*.json` baselines for every available repository, so later runs can report state, readiness, issue, and release changes. A complete capture includes the board, three files per census repository and the dependency snapshot.
 
-The issue census is independently fail-soft. A failed issue fetch sets `issues_available: false`, records an `issue-census-unavailable` error, and leaves that repository's PR and release data intact — and it **skips the issue snapshot** rather than writing an empty array over a good baseline, which would otherwise report every issue as closed on the next run.
+An unavailable or incomplete issue census sets `issues_available: false` and records one `issue-census-unavailable` error for that repository. Any specific completeness errors are also reported. A normal save retains that repository’s PR and release data and skips the issue snapshot so the preceding issue baseline survives. Releases are fetched across all pages.
 
 ### Fetch behavior, UNKNOWN placeholders, and strict mode
 
@@ -150,6 +148,7 @@ The issue census is independently fail-soft. A failed issue fetch sets `issues_a
 
 | Date | Change |
 |---|---|
+| 2026-12-14 | The registered censuses found no new releases. Plugin PRs fell from 41 to 39 and its issue count held at 70 after three additions and three closures. PHP AI Client and the archived Abilities API were unchanged. MCP Adapter #494 is the only upstream readiness change. The 16 required watchlist IDs and their states are unchanged. The supplemental inventory fell from 15 to 13 off-board issues after Google #65 opened and three other issues closed. Reconfirmed the three published provider trackers and their closed milestones. |
 | 2026-12-13 | WordPress AI released 1.6.0 and MCP Adapter released v0.7.3. The plugin reached 70 open issues and 41 open PRs. PHP AI Client gained #311. MCP Adapter gained two issues and lost two. The supplemental inventory now has seven provider and eight shared-package issues outside the board. All 16 dependency IDs resolved. Recorded the new Gutenberg Boot blocker for #741 separately. |
 | 2026-12-04 | The plugin gained seven open issues and one open PR. Its guided-setup checks became pending. MCP Adapter #371 changed readiness. The other repository counts and all 16 dependencies matched December 3. Added a dated inventory of five off-board provider issues and 12 open shared-package issues, separate from registry totals. |
 | 2026-12-03 | Compared with November 1, the four repositories now have 25/61, 36/37, 39/67 and 14/8 open PRs/issues. MCP Adapter published three releases, most recently v0.7.2. The other latest stable releases remain 1.5.0, 1.5.1 and v0.4.0. Gutenberg #74234 closed unmerged, bringing the 16-item watchlist to 8 OPEN, 5 CLOSED and 3 MERGED. All required items resolved. |

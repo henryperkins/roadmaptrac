@@ -73,6 +73,10 @@ mutate_pages '.[0].data.repository.pullRequests.nodes[1].closingIssuesReferences
   "$TMP_DIR/closing.jsonl"
 assert_census_error "$TMP_DIR/closing.jsonl" pr-closing-refs-truncated
 
+mutate_pages 'del(.[0].data.repository.pullRequests.nodes[1].closingIssuesReferences)' \
+  "$TMP_DIR/schema.jsonl"
+assert_census_error "$TMP_DIR/schema.jsonl" pr-schema-invalid
+
 BASE="$TMP_DIR/pr-base.json"
 CUR="$TMP_DIR/pr-current.json"
 

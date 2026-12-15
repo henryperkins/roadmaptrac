@@ -79,19 +79,21 @@ if [ "${1:-}" = api ] && [ "${2:-}" = graphql ] \
   exit 0
 fi
 
-if [ "${1:-}" = release ] && [ "${2:-}" = list ]; then
+if [ "${1:-}" = api ] && [[ "${2:-}" == repos/*/releases\?per_page=100 ]]; then
+  [ "${3:-}" = --paginate ] && [ "${4:-}" = --slurp ] || exit 1
+  repo="${2#repos/}"
+  repo="${repo%/releases?per_page=100}"
+  if [ -n "${WP_AI_TEST_RELEASE_PAGES:-}" ]; then
+    cat "$WP_AI_TEST_RELEASE_PAGES"
+    exit 0
+  fi
+  releases='[map({tag_name:.tagName, name, draft:.isDraft, prerelease:.isPrerelease, published_at:.publishedAt})]'
   if [ -n "${WP_AI_TEST_RELEASES_DIR:-}" ]; then
-    repo=""
-    previous=""
-    for argument in "$@"; do
-      if [ "$previous" = "--repo" ]; then repo="$argument"; fi
-      previous="$argument"
-    done
-    cat "$WP_AI_TEST_RELEASES_DIR/${repo//\//-}.json"
+    jq "$releases" "$WP_AI_TEST_RELEASES_DIR/${repo//\//-}.json"
   elif [ -n "${WP_AI_TEST_RELEASES:-}" ]; then
-    cat "$WP_AI_TEST_RELEASES"
+    jq "$releases" "$WP_AI_TEST_RELEASES"
   else
-    printf '[]\n'
+    printf '[[]]\n'
   fi
   exit 0
 fi

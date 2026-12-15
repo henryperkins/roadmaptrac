@@ -93,6 +93,10 @@ mutate_issues 'map(.data.repository.issues.totalCount=9)' \
   "$TMP_DIR/total.jsonl"
 assert_issue_error "$TMP_DIR/total.jsonl" issue-total-mismatch
 
+mutate_issues 'del(.[0].data.repository.issues.nodes[0].state)' \
+  "$TMP_DIR/schema.jsonl"
+assert_issue_error "$TMP_DIR/schema.jsonl" issue-schema-invalid
+
 # ------------------------------------------------------------- diff contract
 BASE="$TMP_DIR/issues-base.json"
 CUR="$TMP_DIR/issues-cur.json"
@@ -213,20 +217,28 @@ mkdir -p "$FAIL_SNAP"
 cp "$COV_SNAP"/issues-WordPress-ai-*.json "$FAIL_SNAP/issues-WordPress-ai-20260101T000000Z.json"
 baseline_before="$(cat "$FAIL_SNAP/issues-WordPress-ai-20260101T000000Z.json")"
 
-set +e
-WP_AI_TEST_ISSUE_FAIL=1 run_full "$FAIL_SNAP" --json --save >"$TMP_DIR/failsoft.json" 2>/dev/null
-set -e
+assert_issue_save_skipped() {
+  jq -e '
+    (.repositories[0].open_prs | length) == 5
+    and .repositories[0].available
+    and (.repositories[0].issues_available | not)
+    and (.repositories[0].open_issues | length) == 0
+    and ([.repositories[0].validation.errors[]
+          | select(.code=="issue-census-unavailable")] | length) == 1
+    and .repo.issue_gap == null
+  ' "$TMP_DIR/failsoft.json" >/dev/null
+  grep -F 'issue snapshot skipped' "$TMP_DIR/failsoft.err" >/dev/null
+  [ "$(find "$FAIL_SNAP" -maxdepth 1 -name 'issues-WordPress-ai-*.json' | wc -l)" -eq 1 ]
+  [ "$baseline_before" = "$(cat "$FAIL_SNAP/issues-WordPress-ai-20260101T000000Z.json")" ]
+  find "$FAIL_SNAP" -maxdepth 1 -name 'prs-WordPress-ai-*.json' | grep -q .
+  find "$FAIL_SNAP" -maxdepth 1 -name 'releases-WordPress-ai-*.json' | grep -q .
+}
 
-jq -e '
-  (.repositories[0].open_prs | length) == 5
-  and (.repositories[0].issues_available | not)
-  and (.repositories[0].open_issues | length) == 0
-  and ([.repositories[0].validation.errors[]
-        | select(.code=="issue-census-unavailable")] | length) == 1
-  and .repo.issue_gap == null
-' "$TMP_DIR/failsoft.json" >/dev/null
+WP_AI_TEST_ISSUE_FAIL=1 run_full "$FAIL_SNAP" --json --save >"$TMP_DIR/failsoft.json" 2>"$TMP_DIR/failsoft.err"
+assert_issue_save_skipped
 
-[ "$(find "$FAIL_SNAP" -maxdepth 1 -name 'issues-WordPress-ai-*.json' | wc -l)" -eq 1 ]
-[ "$baseline_before" = "$(cat "$FAIL_SNAP/issues-WordPress-ai-20260101T000000Z.json")" ]
+ISSUES="$TMP_DIR/incomplete.jsonl" run_full "$FAIL_SNAP" --json --save >"$TMP_DIR/failsoft.json" 2>"$TMP_DIR/failsoft.err"
+assert_issue_save_skipped
+grep -F 'issue-pagination-incomplete' "$TMP_DIR/failsoft.err" >/dev/null
 
 printf 'issue census tests passed\n'

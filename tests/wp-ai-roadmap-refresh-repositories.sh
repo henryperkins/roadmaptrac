@@ -62,6 +62,16 @@ jq -e '
   ]
 ' <<<"$json" >/dev/null
 
+jq -n '[
+  [range(1;101) | {tag_name:("recent-" + tostring), name:"Recent", draft:false,
+                   prerelease:false, published_at:"2026-07-15T00:00:00Z"}],
+  [{tag_name:"oldest", name:"Oldest", draft:false, prerelease:false,
+    published_at:"2025-05-01T00:00:00Z"}]
+]' >"$TMP_DIR/release-pages.json"
+json="$(WP_AI_TEST_RELEASE_PAGES="$TMP_DIR/release-pages.json" run_census --strict)"
+jq -e 'all(.repositories[]; (.releases|length) == 101 and .releases[0].tag == "oldest")' \
+  <<<"$json" >/dev/null
+
 jq '.data.repository.pullRequests.totalCount = 3' \
   "$PR_DIR/WordPress-mcp-adapter.jsonl" >"$TMP_DIR/malformed.jsonl"
 mv "$TMP_DIR/malformed.jsonl" "$PR_DIR/WordPress-mcp-adapter.jsonl"

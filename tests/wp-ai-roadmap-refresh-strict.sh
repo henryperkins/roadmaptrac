@@ -103,6 +103,16 @@ jq -e '(.validation.ok|not)' "$TMP_DIR/first-strict.json" >/dev/null
 [ "$(find "$FIRST_SNAP_DIR" -maxdepth 1 -type f | wc -l)" -eq 0 ]
 grep -F 'persistence skipped' "$TMP_DIR/first-strict.err" >/dev/null
 
+# A successful first audit without persistence flags is read-only as well.
+PATH="$MOCK_BIN:$PATH" \
+WP_AI_SNAP_DIR="$TMP_DIR/clean-strict-snapshots" \
+WP_AI_TEST_STATE_DIR="$STATE_DIR" \
+WP_AI_TEST_BOARD_PAGES="$ROOT_DIR/tests/fixtures/board-graphql-page.json" \
+  "$ROOT_DIR/wp-ai-roadmap-refresh.sh" --strict --json --no-repo --no-deps \
+  >"$TMP_DIR/first-clean-strict.json"
+jq -e '.validation.ok' "$TMP_DIR/first-clean-strict.json" >/dev/null
+[ ! -e "$TMP_DIR/clean-strict-snapshots" ]
+
 # Normal-mode first run still establishes all four baselines and emits pure JSON.
 PATH="$MOCK_BIN:$PATH" \
 WP_AI_SNAP_DIR="$FIRST_SNAP_DIR" \

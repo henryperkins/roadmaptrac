@@ -23,7 +23,7 @@
 #   ./wp-ai-roadmap-refresh.sh --baseline F    # diff live against snapshot file F instead of the latest
 #   ./wp-ai-roadmap-refresh.sh fetch           # print a normalized board snapshot to stdout
 #   ./wp-ai-roadmap-refresh.sh census          # print the primary repo census plus all tracked repositories
-#   ./wp-ai-roadmap-refresh.sh census --strict # exit 2 if any tracked PR fetch is incomplete or malformed
+#   ./wp-ai-roadmap-refresh.sh census --strict # exit 2 if a tracked PR or issue census is incomplete or malformed
 #   ./wp-ai-roadmap-refresh.sh dependencies    # print the Gutenberg / abilities-api dependency watchlist
 #   ./wp-ai-roadmap-refresh.sh dependencies --json
 #   ./wp-ai-roadmap-refresh.sh dependencies --strict --json   # exit 2 if a required dependency is UNKNOWN
@@ -88,6 +88,13 @@ need() { command -v "$1" >/dev/null 2>&1 || die "'$1' not found in PATH"; }
 # `jq -b` also fixes this at the source, but is not relied on here because the
 # flag's availability varies by jq build. See tests/wp-ai-roadmap-refresh-crlf.sh.
 jq_lines() { jq "$@" | tr -d '\r'; }
+
+print_validation() {
+  jq -r '
+    (.errors[] | "validation error: \(.code): \(.message) \(.context|tostring)"),
+    (.warnings[] | "validation warning: \(.code): \(.message) \(.context|tostring)")
+  ' >&2
+}
 
 usage() { awk 'NR==1{next} /^#/{sub(/^# ?/,"");print;next} {exit}' "$0"; exit 0; }
 
@@ -178,6 +185,29 @@ RENDER_JQ='
   ( if total==0 then "\n_No changes since baseline._" else empty end )'
 
 # --------------- repo census: jq programs (open PRs + releases) --------------
+CENSUS_SCHEMA_JQ='
+  def valid_count: type == "number" and . >= 0 and floor == .;
+  def valid_item_number: valid_count and . > 0;
+  def valid_census_item:
+    type == "object" and (.number | valid_item_number)
+    and (.title | type == "string") and (.url | type == "string")
+    and (.updatedAt | type == "string");
+  def valid_census_connection:
+    type == "object" and (.totalCount | valid_count) and (.nodes | type == "array");
+  def valid_census_pages($connection):
+    length > 0 and all(.[];
+      ((.errors // []) | length == 0)
+      and (.data.repository[$connection] | valid_census_connection
+           and (.pageInfo.hasNextPage | type == "boolean")));
+  def invalid_census($kind; $label): {
+    items: [],
+    validation: {ok:false, errors:[{
+      code:($kind + "-schema-invalid"),
+      message:($label + " census returned malformed GraphQL pages or records"),
+      context:{}
+    }], warnings:[]}
+  };'
+
 # Paginated open-PR query. closingIssuesReferences is authoritative; fallback
 # parsing (exact grammar below) applies only to substantive PRs.
 PR_GQL_QUERY='query($owner: String!, $name: String!, $endCursor: String) {
@@ -204,7 +234,7 @@ PR_GQL_QUERY='query($owner: String!, $name: String!, $endCursor: String) {
 # Normalize slurped PR GraphQL pages -> {items,validation}. Links merge with
 # source precedence closing > fallback-title > fallback-body > fallback-branch
 # > legacy, unique by repo+number, deterministically sorted.
-PR_CENSUS_JQ='
+PR_CENSUS_JQ="$CENSUS_SCHEMA_JQ"'
   def source_rank:
     {"closing":0,"fallback-title":1,"fallback-body":2,"fallback-branch":3,"legacy":4}[.source];
   def unique_links:
@@ -289,7 +319,13 @@ PR_CENSUS_JQ='
         issues: ($links | map(select(.repo == $repo) | .number) | unique)
       };
 
-  . as $pages
+  if (valid_census_pages("pullRequests") and all(.[].data.repository.pullRequests.nodes[];
+    valid_census_item and (.isDraft | type == "boolean")
+    and (.closingIssuesReferences | valid_census_connection
+         and all(.nodes[]; (.number | valid_item_number)
+                 and (.repository.nameWithOwner | type == "string"))))) | not
+  then invalid_census("pr"; "PR")
+  else . as $pages
   | [ $pages[] | .data.repository.pullRequests.nodes[]? ] as $nodes
   | ([ $pages[] | .data.repository.pullRequests.totalCount ] | unique) as $totals
   | ($nodes | map(.number)) as $numbers
@@ -327,7 +363,8 @@ PR_CENSUS_JQ='
   | {
       items: ([ $nodes[] | normalize_pr($repo) ] | sort_by(.number)),
       validation: {ok:(($errors|length)==0), errors:$errors, warnings:$warnings}
-    }'
+    }
+  end'
 
 # ------------------ issue census: jq programs (open issues) ------------------
 # Peer of the PR census. Open issues only: a closed issue leaves the census as a
@@ -351,7 +388,7 @@ ISSUE_GQL_QUERY='query($owner: String!, $name: String!, $endCursor: String) {
 
 # Normalize slurped issue GraphQL pages -> {items,validation}. Records mirror the
 # normalized board shape, so the two join on repo#number without translation.
-ISSUE_CENSUS_JQ='
+ISSUE_CENSUS_JQ="$CENSUS_SCHEMA_JQ"'
   def normalize_issue($repo):
     {
       id: ($repo + "#" + (.number|tostring)),
@@ -370,7 +407,11 @@ ISSUE_CENSUS_JQ='
       updatedAt: .updatedAt
     };
 
-  . as $pages
+  if (valid_census_pages("issues") and all(.[].data.repository.issues.nodes[];
+    valid_census_item and .state == "OPEN" and (.createdAt | type == "string")
+    and (.labels | valid_census_connection) and (.assignees | valid_census_connection))) | not
+  then invalid_census("issue"; "Issue")
+  else . as $pages
   | [ $pages[] | .data.repository.issues.nodes[]? ] as $nodes
   | ([ $pages[] | .data.repository.issues.totalCount ] | unique) as $totals
   | ($nodes | map(.number)) as $numbers
@@ -412,7 +453,8 @@ ISSUE_CENSUS_JQ='
   | {
       items: ([ $nodes[] | normalize_issue($repo) ] | sort_by(.number)),
       validation: {ok:(($errors|length)==0), errors:$errors, warnings:$warnings}
-    }'
+    }
+  end'
 
 # diff two normalized issue arrays -> opened / no-longer-open / changed.
 # labels and assignees compare as SETS so reordering is silent, while from/to
@@ -476,10 +518,13 @@ ISSUE_GAP_JQ='
       validation: {ok:(($errors|length)==0), errors:$errors, warnings:[]}
     }'
 
-# Normalize `gh release list --json ...` -> compact records (oldest..newest).
+# Normalize paginated REST releases into the existing snapshot shape.
 REL_NORMALIZE_JQ='
-  map({ tag: .tagName, name: .name, isDraft: .isDraft, isPrerelease: .isPrerelease, publishedAt: .publishedAt })
-  | sort_by(.publishedAt // "")'
+  if length > 0 and all(.[]; type == "array") then
+    add
+    | map({tag:.tag_name, name, isDraft:.draft, isPrerelease:.prerelease, publishedAt:.published_at})
+    | sort_by(.publishedAt // "")
+  else error("release census returned malformed pages") end'
 
 # board snapshot ($board[0]) + normalized PRs ($prs[0]) -> board<->repo gap.
 # Board cards and issue links join on canonical repository#number keys; legacy
@@ -1139,8 +1184,7 @@ fetch_issue_census() { # repository -> {items,validation} for open issues
 
 fetch_releases() { # repository -> normalized release array
   local repo="${1:-$REPO}"
-  gh release list --repo "$repo" \
-     --json tagName,name,isDraft,isPrerelease,publishedAt --limit 30 \
+  gh api "repos/$repo/releases?per_page=100" --paginate --slurp \
   | jq "$REL_NORMALIZE_JQ"
 }
 
@@ -1148,9 +1192,7 @@ fetch_repository_census_entry() { # repository -> fail-soft census entry
   local repo="$1" prs releases issues issues_ok
   prs="$(mktemp)"; releases="$(mktemp)"; issues="$(mktemp)"
   if fetch_pr_census "$repo" >"$prs" && fetch_releases "$repo" >"$releases"; then
-    # Issues are fetched independently on purpose: folding them into the
-    # all-or-nothing PR/release contract would let one issue-fetch hiccup blank
-    # PR data that arrived fine. A failure here degrades the issue half only.
+    # A failed or incomplete issue census must preserve its last good snapshot.
     issues_ok=1
     fetch_issue_census "$repo" >"$issues" || issues_ok=0
     if [ "$issues_ok" = 0 ]; then
@@ -1160,7 +1202,8 @@ fetch_repository_census_entry() { # repository -> fail-soft census entry
           --slurpfile p "$prs" --slurpfile r "$releases" --slurpfile i "$issues" '
       ($p[0].validation // {ok:true,errors:[],warnings:[]}) as $pv
       | ($i[0].validation // {ok:true,errors:[],warnings:[]}) as $iv
-      | (if $issues_ok == 1 then [] else [{
+      | ($issues_ok == 1 and $iv.ok) as $issues_available
+      | (if $issues_available then [] else [{
           code:"issue-census-unavailable",
           message:"Repository issue census is unavailable",
           context:{repo:$repo}
@@ -1174,10 +1217,10 @@ fetch_repository_census_entry() { # repository -> fail-soft census entry
           | sort_by(.code,(.context|tostring))) as $allerrors
       | {
           repo:$repo,
-          available:true,
-          issues_available:($issues_ok == 1),
+          available:$pv.ok,
+          issues_available:$issues_available,
           open_prs:$p[0].items,
-          open_issues:$i[0].items,
+          open_issues:(if $issues_available then $i[0].items else [] end),
           releases:$r[0],
           validation:{
             ok:(($allerrors|length)==0),
@@ -1535,6 +1578,7 @@ case "${1:-}" in
         }')"
     rm -f "$tr"
     printf '%s\n' "$census_json"
+    jq '.validation' <<<"$census_json" | print_validation
     if [ "$STRICT" = 1 ] && ! jq -e '.validation.ok' >/dev/null <<<"$census_json"; then
       exit 2
     fi
@@ -1561,10 +1605,7 @@ case "${1:-}" in
     esac
     # Human diagnostics go to stderr in every output mode; markdown otherwise
     # exits 2 with no stated reason.
-    jq -r '
-      (.validation.errors[]? | "validation error: \(.code): \(.message) \(.context|tostring)"),
-      (.validation.warnings[]? | "validation warning: \(.code): \(.message) \(.context|tostring)")
-    ' <<<"$dep_json" >&2
+    jq '.validation' <<<"$dep_json" | print_validation
     if [ "$STRICT" = 1 ] && ! jq -e '.validation.ok' >/dev/null <<<"$dep_json"; then
       exit 2
     fi
@@ -1612,7 +1653,6 @@ done
 
 # ----------------------------- main -----------------------------------------
 need gh; need jq
-mkdir -p "$SNAP_DIR"
 
 TMP_CUR=""; DIFF_FILE=""; TMP_PR_CENSUS=""; TMP_PRS=""; TMP_REL=""; TMP_DEPS=""
 TMP_REPOSITORY_CENSUS=""; TMP_REPO_DIR=""; REPOSITORIES_JSON=""
@@ -1777,15 +1817,12 @@ case "$OUT_MODE" in
 esac
 
 # Human diagnostics go to stderr so stdout stays a pure report/JSON stream.
-jq -r '
-  (.errors[] | "validation error: \(.code): \(.message) \(.context|tostring)"),
-  (.warnings[] | "validation warning: \(.code): \(.message) \(.context|tostring)")
-' "$AGG_FILE" >&2
+print_validation < "$AGG_FILE"
 
 # Strict gate: report first, then refuse all persistence (including first-run
 # baseline establishment) on audit violations.
 if [ "$STRICT" = 1 ] && [ "$VALIDATION_OK" != true ]; then
-  if [ "$SAVE" = 1 ] || [ "$FIRST_RUN" = 1 ]; then
+  if [ "$SAVE" = 1 ] || [ "$UPDATE_CHANGELOG" = 1 ] || [ "$FIRST_RUN" = 1 ]; then
     printf 'persistence skipped: strict validation failed\n' >&2
   fi
   [ "$UPDATE_CHANGELOG" = 0 ] || printf 'changelog skipped: strict validation failed\n' >&2
@@ -1794,7 +1831,8 @@ fi
 
 [ "$UPDATE_CHANGELOG" = 1 ] && append_changelog "$DIFF_FILE" "$BASE_LABEL" "$REPO_EXTRA$DEPS_EXTRA"
 
-if [ "$SAVE" = 1 ] || [ "$FIRST_RUN" = 1 ]; then
+if [ "$SAVE" = 1 ] || { [ "$STRICT" = 0 ] && [ "$FIRST_RUN" = 1 ]; }; then
+  mkdir -p "$SNAP_DIR"
   TS="$(date -u +%Y%m%dT%H%M%SZ)"
   SNAP_VERB="Saved snapshot"
   [ "$FIRST_RUN" = 0 ] || SNAP_VERB="Baseline established"
